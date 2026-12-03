@@ -1,0 +1,1294 @@
+[
+ {
+  "file": "ma-w9-01.png",
+  "format": "table",
+  "kicker": "Zodiac signs",
+  "headline": "Zodiac Signs\nby Season",
+  "sub": "Where each sign falls in the year",
+  "colA": "SIGN",
+  "colB": "SEASON · MODALITY",
+  "note": "Northern Hemisphere seasons.",
+  "rows": [
+   [
+    "Aries",
+    "Early spring · Cardinal"
+   ],
+   [
+    "Taurus",
+    "Mid-spring · Fixed"
+   ],
+   [
+    "Gemini",
+    "Late spring · Mutable"
+   ],
+   [
+    "Cancer",
+    "Early summer · Cardinal"
+   ],
+   [
+    "Leo",
+    "Midsummer · Fixed"
+   ],
+   [
+    "Virgo",
+    "Late summer · Mutable"
+   ],
+   [
+    "Libra",
+    "Early autumn · Cardinal"
+   ],
+   [
+    "Scorpio",
+    "Mid-autumn · Fixed"
+   ],
+   [
+    "Sagittarius",
+    "Late autumn · Mutable"
+   ],
+   [
+    "Capricorn",
+    "Early winter · Cardinal"
+   ],
+   [
+    "Aquarius",
+    "Midwinter · Fixed"
+   ],
+   [
+    "Pisces",
+    "Late winter · Mutable"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w9-02.png",
+  "format": "kit",
+  "kicker": "Free printable",
+  "headline": "Signs and\nRuling Planets",
+  "sub": "12 signs and 10 planets on one page",
+  "page": "birth-chart-cheat-sheet",
+  "banner": "6 printable pages · midnightalmanac.com"
+ },
+ {
+  "file": "ma-w9-03.png",
+  "format": "card",
+  "kicker": "Tarot card meanings",
+  "numeral": "V",
+  "arcana": "MINOR ARCANA · WANDS",
+  "name": "Five of Wands",
+  "sub": "Tarot card meaning",
+  "desc": "Five young people swing their wands at one another in what looks like a lively clash or a mock battle.",
+  "upright": [
+   "Competition",
+   "Friction",
+   "Debate",
+   "Challenge"
+  ],
+  "reversed": [
+   "Avoiding conflict",
+   "Truce",
+   "Inner tension",
+   "Resolution"
+  ],
+  "rows": [
+   [
+    "In love",
+    "Differences to talk through"
+   ],
+   [
+    "In career",
+    "Rivalry that can sharpen ideas"
+   ],
+   [
+    "As advice",
+    "Pick your battles with care"
+   ],
+   [
+    "Yes or no",
+    "Not clear yet"
+   ]
+  ],
+  "note": "Rider-Waite-Smith deck · Minor Arcana: the suit of Wands"
+ },
+ {
+  "file": "ma-w9-04.png",
+  "format": "spread",
+  "kicker": "Tarot spreads",
+  "headline": "Holiday\nTarot Spread",
+  "sub": "3 cards for a calmer December",
+  "cards": [
+   [
+    "I",
+    "Joy",
+    "What brings me joy?"
+   ],
+   [
+    "II",
+    "Drain",
+    "What drains my energy?"
+   ],
+   [
+    "III",
+    "Care",
+    "What would help me?"
+   ]
+  ],
+  "steps": [
+   "Take one slow breath and shuffle.",
+   "Lay three cards left to right.",
+   "Choose one small, kind action."
+  ]
+ },
+ {
+  "file": "ma-w9-05.png",
+  "format": "iconlist",
+  "kicker": "Rising signs",
+  "headline": "Capricorn\nRising",
+  "sub": "Traits linked with this Ascendant",
+  "rows": [
+   [
+    "Composed",
+    "Calm and measured at first",
+    ""
+   ],
+   [
+    "Ambitious",
+    "Keeps long goals in view",
+    ""
+   ],
+   [
+    "Responsible",
+    "Often seen as dependable",
+    ""
+   ],
+   [
+    "Reserved",
+    "Warms up with time",
+    ""
+   ],
+   [
+    "Practical",
+    "Asks what will work",
+    ""
+   ],
+   [
+    "Dry humor",
+    "Wit that arrives quietly",
+    ""
+   ]
+  ]
+ },
+ {
+  "file": "ma-w9-06.png",
+  "format": "spread",
+  "kicker": "New moon tarot",
+  "headline": "Sagittarius\nNew Moon",
+  "sub": "4 cards to set an intention",
+  "cards": [
+   [
+    "I",
+    "Hope",
+    "What am I hoping for?"
+   ],
+   [
+    "II",
+    "Path",
+    "Where could I explore?"
+   ],
+   [
+    "III",
+    "Lesson",
+    "What can I learn?"
+   ],
+   [
+    "IV",
+    "Step",
+    "What is my first step?"
+   ]
+  ],
+  "steps": [
+   "Write your intention first.",
+   "Draw four cards left to right.",
+   "Revisit your notes at full moon."
+  ]
+ },
+ {
+  "file": "ma-w9-07.png",
+  "format": "kit",
+  "kicker": "Free astrology kit",
+  "headline": "Moon Phase\nMeanings",
+  "sub": "Each of the 8 phases and what to do",
+  "page": "moon-phase-meanings",
+  "banner": "6 printable pages · midnightalmanac.com"
+ },
+ {
+  "file": "ma-w9-08.png",
+  "format": "table",
+  "kicker": "Tarot and astrology",
+  "headline": "Tarot Cards\nby Sign",
+  "sub": "The Major Arcana card paired with each sign",
+  "colA": "SIGN",
+  "colB": "CARD · NUMBER",
+  "note": "Golden Dawn pairings; other systems differ.",
+  "rows": [
+   [
+    "Aries",
+    "The Emperor · IV"
+   ],
+   [
+    "Taurus",
+    "The Hierophant · V"
+   ],
+   [
+    "Gemini",
+    "The Lovers · VI"
+   ],
+   [
+    "Cancer",
+    "The Chariot · VII"
+   ],
+   [
+    "Leo",
+    "Strength · VIII"
+   ],
+   [
+    "Virgo",
+    "The Hermit · IX"
+   ],
+   [
+    "Libra",
+    "Justice · XI"
+   ],
+   [
+    "Scorpio",
+    "Death · XIII"
+   ],
+   [
+    "Sagittarius",
+    "Temperance · XIV"
+   ],
+   [
+    "Capricorn",
+    "The Devil · XV"
+   ],
+   [
+    "Aquarius",
+    "The Star · XVII"
+   ],
+   [
+    "Pisces",
+    "The Moon · XVIII"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w9-09.png",
+  "format": "kit",
+  "kicker": "Free printable",
+  "headline": "Tarot Journal\nPage",
+  "sub": "Room for your question and 3 cards",
+  "page": "tarot-journal-page",
+  "banner": "6 printable pages · midnightalmanac.com"
+ },
+ {
+  "file": "ma-w9-10.png",
+  "format": "glossary",
+  "kicker": "Astrology glossary",
+  "headline": "Asteroids\nand Points",
+  "sub": "18 extras you may see in a chart",
+  "terms": [
+   [
+    "Chiron",
+    "wounds and healing"
+   ],
+   [
+    "Ceres",
+    "care and nurture"
+   ],
+   [
+    "Pallas",
+    "wisdom and strategy"
+   ],
+   [
+    "Juno",
+    "commitment"
+   ],
+   [
+    "Vesta",
+    "devotion and focus"
+   ],
+   [
+    "Lilith",
+    "raw instinct, a point"
+   ],
+   [
+    "North Node",
+    "direction of growth"
+   ],
+   [
+    "South Node",
+    "familiar habits"
+   ],
+   [
+    "Fortune",
+    "Part of Fortune, a point"
+   ],
+   [
+    "Vertex",
+    "point of encounters"
+   ],
+   [
+    "Eros",
+    "passion and desire"
+   ],
+   [
+    "Psyche",
+    "the inner self"
+   ],
+   [
+    "Astraea",
+    "fairness and closure"
+   ],
+   [
+    "Centaur",
+    "body class of Chiron"
+   ],
+   [
+    "Dwarf planet",
+    "class that has Ceres"
+   ],
+   [
+    "Belt",
+    "between Mars and Jupiter"
+   ],
+   [
+    "Orb",
+    "allowed gap for aspects"
+   ],
+   [
+    "Ephemeris",
+    "table of positions"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w9-11.png",
+  "format": "card",
+  "kicker": "Tarot card meanings",
+  "numeral": "VI",
+  "arcana": "MINOR ARCANA · WANDS",
+  "name": "Six of Wands",
+  "sub": "Tarot card meaning",
+  "desc": "A rider wearing a laurel wreath holds a wand crowned with another, while people with wands walk beside him.",
+  "upright": [
+   "Victory",
+   "Recognition",
+   "Confidence",
+   "Progress"
+  ],
+  "reversed": [
+   "Self-doubt",
+   "Delayed praise",
+   "Pride",
+   "Setback"
+  ],
+  "rows": [
+   [
+    "In love",
+    "Feeling proud of each other"
+   ],
+   [
+    "In career",
+    "Your effort gets noticed"
+   ],
+   [
+    "As advice",
+    "Accept the praise with grace"
+   ],
+   [
+    "Yes or no",
+    "Yes"
+   ]
+  ],
+  "note": "Rider-Waite-Smith deck · Minor Arcana: the suit of Wands"
+ },
+ {
+  "file": "ma-w9-12.png",
+  "format": "iconlist",
+  "kicker": "Journal prompts",
+  "headline": "Sagittarius\nJournal",
+  "sub": "7 prompts for the Archer's season",
+  "rows": [
+   [
+    "Explore",
+    "What do I want to discover?",
+    ""
+   ],
+   [
+    "Learn",
+    "What am I curious about?",
+    ""
+   ],
+   [
+    "Believe",
+    "Which belief has changed?",
+    ""
+   ],
+   [
+    "Honesty",
+    "What truth needs saying?",
+    ""
+   ],
+   [
+    "Freedom",
+    "Where do I need more room?",
+    ""
+   ],
+   [
+    "Hope",
+    "What am I hopeful about?",
+    ""
+   ],
+   [
+    "Aim",
+    "Where will I point my arrow?",
+    ""
+   ]
+  ]
+ },
+ {
+  "file": "ma-w9-13.png",
+  "format": "kit",
+  "kicker": "Free astrology kit",
+  "headline": "The 12 Houses\nof Astrology",
+  "sub": "Life areas and natural signs",
+  "page": "12-houses",
+  "banner": "6 printable pages · midnightalmanac.com"
+ },
+ {
+  "file": "ma-w9-14.png",
+  "format": "spread",
+  "kicker": "Tarot spreads",
+  "headline": "Goal Setting\nTarot Spread",
+  "sub": "4 cards to plan with intention",
+  "cards": [
+   [
+    "I",
+    "Aim",
+    "What do I truly want?"
+   ],
+   [
+    "II",
+    "Gift",
+    "What strength helps me?"
+   ],
+   [
+    "III",
+    "Block",
+    "What may slow me down?"
+   ],
+   [
+    "IV",
+    "Step",
+    "What can I do this week?"
+   ]
+  ],
+  "steps": [
+   "Name one goal before shuffling.",
+   "Read each card as a prompt.",
+   "Write down one clear action."
+  ]
+ },
+ {
+  "file": "ma-w9-15.png",
+  "format": "table",
+  "kicker": "Moon phases",
+  "headline": "When the\nMoon Rises",
+  "sub": "About when each of the 8 phases comes up",
+  "colA": "PHASE",
+  "colB": "RISES AROUND",
+  "note": "Approximate; varies by place and season.",
+  "rows": [
+   [
+    "New Moon",
+    "Sunrise (not visible)"
+   ],
+   [
+    "Wax. crescent",
+    "Mid-morning"
+   ],
+   [
+    "First quarter",
+    "Midday"
+   ],
+   [
+    "Wax. gibbous",
+    "Mid-afternoon"
+   ],
+   [
+    "Full Moon",
+    "Sunset"
+   ],
+   [
+    "Wan. gibbous",
+    "Mid-evening"
+   ],
+   [
+    "Last quarter",
+    "Midnight"
+   ],
+   [
+    "Wan. crescent",
+    "The hours before dawn"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w9-16.png",
+  "format": "iconlist",
+  "kicker": "Moon phases",
+  "headline": "The Waning\nMoon",
+  "sub": "What each fading phase invites",
+  "rows": [
+   [
+    "Full Moon",
+    "See clearly and celebrate",
+    "full"
+   ],
+   [
+    "Waning Gibbous",
+    "Share and give thanks",
+    "waning-gibbous"
+   ],
+   [
+    "Last Quarter",
+    "Let go of what is done",
+    "last-quarter"
+   ],
+   [
+    "Waning Crescent",
+    "Rest and recover",
+    "waning-crescent"
+   ],
+   [
+    "New Moon",
+    "Begin again, gently",
+    "new"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w9-17.png",
+  "format": "table",
+  "kicker": "Astrology cheat sheet",
+  "headline": "Exalted\nPlanets",
+  "sub": "Exaltation and fall of the 7 classics",
+  "colA": "PLANET",
+  "colB": "EXALTED IN · FALL IN",
+  "note": "Traditional dignities of the 7 classical planets.",
+  "rows": [
+   [
+    "Sun",
+    "Aries · Libra"
+   ],
+   [
+    "Moon",
+    "Taurus · Scorpio"
+   ],
+   [
+    "Mercury",
+    "Virgo · Pisces"
+   ],
+   [
+    "Venus",
+    "Pisces · Virgo"
+   ],
+   [
+    "Mars",
+    "Capricorn · Cancer"
+   ],
+   [
+    "Jupiter",
+    "Cancer · Capricorn"
+   ],
+   [
+    "Saturn",
+    "Libra · Aries"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w9-18.png",
+  "format": "kit",
+  "kicker": "Free printable",
+  "headline": "Moon Phase\nTracker",
+  "sub": "Shade each night and write intentions",
+  "page": "moon-phase-tracker",
+  "banner": "6 printable pages · midnightalmanac.com"
+ },
+ {
+  "file": "ma-w9-19.png",
+  "format": "glossary",
+  "kicker": "Astrology glossary",
+  "headline": "Astrology\nDictionary",
+  "sub": "18 words behind the sky calendar",
+  "terms": [
+   [
+    "Zodiac",
+    "a band of twelve signs"
+   ],
+   [
+    "Ecliptic",
+    "the Sun's yearly path"
+   ],
+   [
+    "Tropical",
+    "zodiac tied to seasons"
+   ],
+   [
+    "Sidereal",
+    "zodiac tied to stars"
+   ],
+   [
+    "Ingress",
+    "a planet enters a sign"
+   ],
+   [
+    "Equinox",
+    "day and night near equal"
+   ],
+   [
+    "Solstice",
+    "longest or shortest day"
+   ],
+   [
+    "Station",
+    "planet seems to pause"
+   ],
+   [
+    "Direct",
+    "moving forward again"
+   ],
+   [
+    "Cazimi",
+    "planet joined to the Sun"
+   ],
+   [
+    "Combust",
+    "planet close to the Sun"
+   ],
+   [
+    "Luminaries",
+    "the Sun and the Moon"
+   ],
+   [
+    "Degree",
+    "one of 360 in a circle"
+   ],
+   [
+    "Hemisphere",
+    "one half of the chart"
+   ],
+   [
+    "Horizon",
+    "the rising-setting line"
+   ],
+   [
+    "Meridian",
+    "the top-bottom line"
+   ],
+   [
+    "Applying",
+    "aspect still forming"
+   ],
+   [
+    "Separating",
+    "aspect moving apart"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w9-20.png",
+  "format": "spread",
+  "kicker": "Daily tarot",
+  "headline": "Evening\nTarot Spread",
+  "sub": "3 cards to close the day",
+  "cards": [
+   [
+    "I",
+    "Bright",
+    "What went well today?"
+   ],
+   [
+    "II",
+    "Release",
+    "What can I put down?"
+   ],
+   [
+    "III",
+    "Carry",
+    "What comes with me?"
+   ]
+  ],
+  "steps": [
+   "Sit somewhere quiet.",
+   "Draw three cards slowly.",
+   "Note one line for each card."
+  ]
+ },
+ {
+  "file": "ma-w9-21.png",
+  "format": "card",
+  "kicker": "Tarot card meanings",
+  "numeral": "VII",
+  "arcana": "MINOR ARCANA · WANDS",
+  "name": "Seven of Wands",
+  "sub": "Tarot card meaning",
+  "desc": "A man on higher ground grips his wand with both hands, facing six other wands raised from below.",
+  "upright": [
+   "Standing firm",
+   "Courage",
+   "Defense",
+   "Conviction"
+  ],
+  "reversed": [
+   "Overwhelm",
+   "Giving in",
+   "Defensiveness",
+   "Self-doubt"
+  ],
+  "rows": [
+   [
+    "In love",
+    "Stand up for what matters"
+   ],
+   [
+    "In career",
+    "Hold your ground calmly"
+   ],
+   [
+    "As advice",
+    "Know which values to protect"
+   ],
+   [
+    "Yes or no",
+    "Yes, with effort"
+   ]
+  ],
+  "note": "Rider-Waite-Smith deck · Minor Arcana: the suit of Wands"
+ },
+ {
+  "file": "ma-w9-22.png",
+  "format": "kit",
+  "kicker": "Free astrology kit",
+  "headline": "Major Arcana\nMeanings",
+  "sub": "All 22 cards with short meanings",
+  "page": "major-arcana-meanings",
+  "banner": "6 printable pages · midnightalmanac.com"
+ },
+ {
+  "file": "ma-w9-23.png",
+  "format": "iconlist",
+  "kicker": "Capricorn mood",
+  "headline": "Capricorn\nAesthetic",
+  "sub": "Earthy, timeless and quietly bold",
+  "rows": [
+   [
+    "Charcoal Gray",
+    "Tailored and understated",
+    ""
+   ],
+   [
+    "Deep Forest",
+    "Evergreen calm",
+    ""
+   ],
+   [
+    "The Sea-Goat",
+    "Half goat, half fish",
+    ""
+   ],
+   [
+    "Mountain Peaks",
+    "The long, steady climb",
+    ""
+   ],
+   [
+    "Old Books",
+    "Wisdom that lasts",
+    ""
+   ],
+   [
+    "Antique Clocks",
+    "Respect for time",
+    ""
+   ],
+   [
+    "Saturn Rings",
+    "A nod to the ruling planet",
+    ""
+   ]
+  ]
+ },
+ {
+  "file": "ma-w9-24.png",
+  "format": "table",
+  "kicker": "Astrology cheat sheet",
+  "headline": "Planet\nSymbols",
+  "sub": "How to spot each glyph on your chart",
+  "colA": "BODY",
+  "colB": "WHAT THE GLYPH LOOKS LIKE",
+  "note": "Glyph styles vary a little between charts.",
+  "rows": [
+   [
+    "Sun",
+    "Circle with a dot in the center"
+   ],
+   [
+    "Moon",
+    "Crescent"
+   ],
+   [
+    "Mercury",
+    "Horned circle above a cross"
+   ],
+   [
+    "Venus",
+    "Circle above a cross"
+   ],
+   [
+    "Mars",
+    "Circle with an arrow"
+   ],
+   [
+    "Jupiter",
+    "Curve joined to a cross, like a 4"
+   ],
+   [
+    "Saturn",
+    "Cross above a curved hook"
+   ],
+   [
+    "Uranus",
+    "Letter H shape above a small circle"
+   ],
+   [
+    "Neptune",
+    "Trident with a cross below"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w9-25.png",
+  "format": "glossary",
+  "kicker": "Full moon",
+  "headline": "Full Moon\nJournal",
+  "sub": "18 words to start your writing",
+  "terms": [
+   [
+    "Release",
+    "what can I let go of?"
+   ],
+   [
+    "Notice",
+    "what is now clear?"
+   ],
+   [
+    "Thank",
+    "who helped me lately?"
+   ],
+   [
+    "Celebrate",
+    "what did I finish?"
+   ],
+   [
+    "Forgive",
+    "where can I soften?"
+   ],
+   [
+    "Rest",
+    "what would restore me?"
+   ],
+   [
+    "Name",
+    "what am I feeling?"
+   ],
+   [
+    "Accept",
+    "what can I not change?"
+   ],
+   [
+    "Choose",
+    "what do I keep?"
+   ],
+   [
+    "Clear",
+    "what feels cluttered?"
+   ],
+   [
+    "Honor",
+    "what took courage?"
+   ],
+   [
+    "Ask",
+    "what do I need now?"
+   ],
+   [
+    "Listen",
+    "what keeps returning?"
+   ],
+   [
+    "Grow",
+    "where have I changed?"
+   ],
+   [
+    "Share",
+    "what can I give?"
+   ],
+   [
+    "Pause",
+    "where am I rushing?"
+   ],
+   [
+    "Trust",
+    "what do I already know?"
+   ],
+   [
+    "Close",
+    "what is complete?"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w9-26.png",
+  "format": "spread",
+  "kicker": "Love tarot spreads",
+  "headline": "Single Love\nTarot Spread",
+  "sub": "4 cards for an open heart",
+  "cards": [
+   [
+    "I",
+    "Want",
+    "What do I truly want?"
+   ],
+   [
+    "II",
+    "Offer",
+    "What do I bring?"
+   ],
+   [
+    "III",
+    "Heal",
+    "What still needs care?"
+   ],
+   [
+    "IV",
+    "Open",
+    "How can I stay open?"
+   ]
+  ],
+  "steps": [
+   "Think about love as you shuffle.",
+   "Lay four cards in a row.",
+   "Read them as advice, not fate."
+  ]
+ },
+ {
+  "file": "ma-w9-27.png",
+  "format": "kit",
+  "kicker": "Free printable",
+  "headline": "Read Your\nBirth Chart",
+  "sub": "Sun, Moon, rising and space for yours",
+  "page": "birth-chart-cheat-sheet",
+  "banner": "6 printable pages · midnightalmanac.com"
+ },
+ {
+  "file": "ma-w9-28.png",
+  "format": "iconlist",
+  "kicker": "Moon phases",
+  "headline": "The Waxing\nMoon",
+  "sub": "What each growing phase invites",
+  "rows": [
+   [
+    "New Moon",
+    "Set an intention",
+    "new"
+   ],
+   [
+    "Waxing Crescent",
+    "Plan with hope",
+    "waxing-crescent"
+   ],
+   [
+    "First Quarter",
+    "Decide and take action",
+    "first-quarter"
+   ],
+   [
+    "Waxing Gibbous",
+    "Refine and be patient",
+    "waxing-gibbous"
+   ],
+   [
+    "Full Moon",
+    "Notice what has grown",
+    "full"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w9-29.png",
+  "format": "kit",
+  "kicker": "Free astrology kit",
+  "headline": "Astrology\nStarter Kit",
+  "sub": "Zodiac, moon and tarot pages to print",
+  "page": "cover",
+  "banner": "6 printable pages · midnightalmanac.com"
+ },
+ {
+  "file": "ma-w9-30.png",
+  "format": "table",
+  "kicker": "Zodiac signs",
+  "headline": "Capricorn\nFacts",
+  "sub": "The Sea-Goat at a glance",
+  "colA": "FACT",
+  "colB": "CAPRICORN",
+  "note": "Dates can shift by a day from year to year.",
+  "rows": [
+   [
+    "Dates",
+    "Dec 22 — Jan 19"
+   ],
+   [
+    "Element",
+    "Earth"
+   ],
+   [
+    "Modality",
+    "Cardinal"
+   ],
+   [
+    "Ruler",
+    "Saturn"
+   ],
+   [
+    "Symbol",
+    "Sea-Goat"
+   ],
+   [
+    "House",
+    "Natural ruler of the 10th"
+   ],
+   [
+    "Opposite",
+    "Cancer"
+   ],
+   [
+    "Before it",
+    "Sagittarius"
+   ],
+   [
+    "After it",
+    "Aquarius"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w9-31.png",
+  "format": "glossary",
+  "kicker": "Zodiac signs",
+  "headline": "Capricorn\nTraits",
+  "sub": "18 words linked with the Sea-Goat",
+  "terms": [
+   [
+    "Disciplined",
+    "keeps at the task"
+   ],
+   [
+    "Ambitious",
+    "aims high"
+   ],
+   [
+    "Patient",
+    "plays the long game"
+   ],
+   [
+    "Practical",
+    "wants what works"
+   ],
+   [
+    "Responsible",
+    "follows through"
+   ],
+   [
+    "Loyal",
+    "stays for the long run"
+   ],
+   [
+    "Organized",
+    "likes a clear plan"
+   ],
+   [
+    "Resourceful",
+    "uses what is there"
+   ],
+   [
+    "Prudent",
+    "thinks before acting"
+   ],
+   [
+    "Persistent",
+    "climbs step by step"
+   ],
+   [
+    "Reserved",
+    "private at first"
+   ],
+   [
+    "Witty",
+    "dry, sharp humor"
+   ],
+   [
+    "Traditional",
+    "values what lasts"
+   ],
+   [
+    "Reliable",
+    "shows up"
+   ],
+   [
+    "Stubborn",
+    "slow to change course"
+   ],
+   [
+    "Serious",
+    "can forget to play"
+   ],
+   [
+    "Guarded",
+    "trust takes time"
+   ],
+   [
+    "Hard on self",
+    "sets a very high bar"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w9-32.png",
+  "format": "card",
+  "kicker": "Tarot card meanings",
+  "numeral": "VIII",
+  "arcana": "MINOR ARCANA · WANDS",
+  "name": "Eight of Wands",
+  "sub": "Tarot card meaning",
+  "desc": "Eight wands fly side by side through a clear sky, slanting down over open land with a river.",
+  "upright": [
+   "Speed",
+   "Movement",
+   "News",
+   "Momentum"
+  ],
+  "reversed": [
+   "Delays",
+   "Rushing",
+   "Frustration",
+   "Scattered energy"
+  ],
+  "rows": [
+   [
+    "In love",
+    "Things may move quickly"
+   ],
+   [
+    "In career",
+    "Fast progress on open tasks"
+   ],
+   [
+    "As advice",
+    "Act while the way is clear"
+   ],
+   [
+    "Yes or no",
+    "Yes"
+   ]
+  ],
+  "note": "Rider-Waite-Smith deck · Minor Arcana: the suit of Wands"
+ },
+ {
+  "file": "ma-w9-33.png",
+  "format": "spread",
+  "kicker": "Tarot spreads",
+  "headline": "Dream\nTarot Spread",
+  "sub": "3 cards to reflect on a dream",
+  "cards": [
+   [
+    "I",
+    "Feeling",
+    "What mood stayed?"
+   ],
+   [
+    "II",
+    "Theme",
+    "What stands out?"
+   ],
+   [
+    "III",
+    "Waking",
+    "Where does it echo?"
+   ]
+  ],
+  "steps": [
+   "Write the dream down first.",
+   "Draw three cards left to right.",
+   "Trust your own associations."
+  ]
+ },
+ {
+  "file": "ma-w9-34.png",
+  "format": "kit",
+  "kicker": "Free printable",
+  "headline": "Astrology\nHouses Guide",
+  "sub": "All 12 houses and how to read them",
+  "page": "12-houses",
+  "banner": "6 printable pages · midnightalmanac.com"
+ },
+ {
+  "file": "ma-w9-35.png",
+  "format": "iconlist",
+  "kicker": "Capricorn season",
+  "headline": "Capricorn\nSeason",
+  "sub": "6 themes from late December on",
+  "rows": [
+   [
+    "Goals",
+    "What am I building?",
+    ""
+   ],
+   [
+    "Structure",
+    "Which routine supports me?",
+    ""
+   ],
+   [
+    "Patience",
+    "What needs more time?",
+    ""
+   ],
+   [
+    "Boundaries",
+    "Where do I need a limit?",
+    ""
+   ],
+   [
+    "Legacy",
+    "What do I want to last?",
+    ""
+   ],
+   [
+    "Rest",
+    "How will I recharge?",
+    ""
+   ]
+  ]
+ }
+]
