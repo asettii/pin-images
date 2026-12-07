@@ -1,0 +1,1343 @@
+[
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "*Pumpkin* Peanut Butter Dog Treats",
+  "subtitle": "3 ingredients, crunchy biscuits in about 30 minutes.",
+  "chips": [
+   [
+    "Prep",
+    "10 min"
+   ],
+   [
+    "Bake",
+    "20–25 min"
+   ],
+   [
+    "Makes",
+    "about 30"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "1",
+    "cup canned pure pumpkin (not pie filling)"
+   ],
+   [
+    "½",
+    "cup peanut butter, xylitol-free"
+   ],
+   [
+    "2½",
+    "cups oat flour (blended rolled oats)"
+   ]
+  ],
+  "steps": [
+   "Heat oven to *350°F (175°C)*; line a tray",
+   "Stir pumpkin and peanut butter until smooth",
+   "Mix in the oat flour to a soft dough",
+   "Roll *¼ inch* thick and cut small shapes",
+   "Bake *20–25 min* until firm",
+   "Cool completely; jar 1 week, fridge 2 weeks"
+  ],
+  "note": "Check every peanut butter label for xylitol: it is toxic to dogs.",
+  "file": "pc-w1-01-pumpkin-dog-treats"
+ },
+ {
+  "layout": "tips",
+  "category": "christmas",
+  "art": "tree",
+  "title": "Cat Proof *Christmas Tree*",
+  "subtitle": "9 tips to keep the tree standing and your cat safe.",
+  "tips": [
+   [
+    "Anchor the tree",
+    "Tie it to a wall hook so a climbing cat can’t tip it over."
+   ],
+   [
+    "Pick a sturdy base",
+    "A wide, heavy stand, or a small tree on a table."
+   ],
+   [
+    "Skip the tinsel",
+    "Swallowed tinsel and ribbon can block a cat’s gut."
+   ],
+   [
+    "Unbreakables down low",
+    "Felt, wood or plastic ornaments on the bottom branches."
+   ],
+   [
+    "Close the hooks",
+    "Pinch metal hooks shut so ornaments can’t drop."
+   ],
+   [
+    "Cover the tree water",
+    "It can hold sap, bacteria or preservatives."
+   ],
+   [
+    "Hide the cords",
+    "Use cord covers and unplug the lights when you’re out."
+   ],
+   [
+    "No edible ornaments",
+    "No popcorn strings, candy canes or salt dough."
+   ],
+   [
+    "Offer a better spot",
+    "A cat tree or window perch nearby is more tempting."
+   ]
+  ],
+  "note": "Real tree? Pine needles can upset a cat’s stomach, so sweep them up daily.",
+  "file": "pc-w1-02-cat-proof-christmas-tree"
+ },
+ {
+  "layout": "safelist",
+  "category": "training",
+  "art": "puppy",
+  "title": "Dog *Body Language*",
+  "subtitle": "Happy, worried or warning? Read it at a glance.",
+  "safeTitle": "Relaxed & happy",
+  "safe": [
+   {
+    "name": "Soft eyes, relaxed face"
+   },
+   {
+    "name": "Loose, wiggly body"
+   },
+   {
+    "name": "Mouth open, soft tongue"
+   },
+   {
+    "name": "Wide, swishy tail wag"
+   },
+   {
+    "name": "Play bow",
+    "tip": "front down, bottom up"
+   }
+  ],
+  "neverTitle": "Stressed or worried",
+  "never": [
+   {
+    "name": "Lip licking or yawning",
+    "tip": "when not tired or hungry"
+   },
+   {
+    "name": "Whale eye",
+    "tip": "the whites of the eyes show"
+   },
+   {
+    "name": "Ears pinned back"
+   },
+   {
+    "name": "Tail tucked low"
+   },
+   {
+    "name": "Turning away, paw lift"
+   }
+  ],
+  "carefulTitle": "Give space now",
+  "careful": [
+   {
+    "name": "Stiff, frozen body"
+   },
+   {
+    "name": "Hard stare"
+   },
+   {
+    "name": "Growl or lifted lip"
+   }
+  ],
+  "note": "A growl is a warning, not bad behaviour. Never punish it: give space and ask a trainer for help.",
+  "file": "pc-w1-03-dog-body-language"
+ },
+ {
+  "layout": "names",
+  "category": "names",
+  "art": "puppy",
+  "title": "*Girl Dog Names*: 36 Cute Ideas",
+  "subtitle": "Sweet, foodie and unique names for your new girl.",
+  "groups": [
+   {
+    "name": "Sweet",
+    "items": [
+     "Daisy",
+     "Rosie",
+     "Hazel",
+     "Poppy",
+     "Willow",
+     "Luna",
+     "Bella",
+     "Ruby",
+     "Millie",
+     "Nala",
+     "Lola",
+     "Ivy"
+    ]
+   },
+   {
+    "name": "Foodie",
+    "items": [
+     "Honey",
+     "Maple",
+     "Peaches",
+     "Olive",
+     "Cookie",
+     "Ginger",
+     "Mocha",
+     "Pepper",
+     "Clementine",
+     "Biscuit",
+     "Butter",
+     "Sugar"
+    ]
+   },
+   {
+    "name": "Unique",
+    "items": [
+     "Juniper",
+     "Marigold",
+     "Wren",
+     "Clover",
+     "Pixie",
+     "Indie",
+     "Sage",
+     "Echo",
+     "Opal",
+     "Zuzu",
+     "Birdie",
+     "Dottie"
+    ]
+   }
+  ],
+  "note": "Tip: names with one or two syllables are easiest for dogs to learn.",
+  "file": "pc-w1-04-girl-dog-names"
+ },
+ {
+  "layout": "checklist",
+  "category": "kitten",
+  "art": "kitten",
+  "title": "New *Kitten* Checklist",
+  "subtitle": "16 things to have ready before day one.",
+  "groups": [
+   {
+    "name": "Feeding",
+    "items": [
+     "Kitten food (same as before)",
+     "Shallow food bowl",
+     "Water bowl or fountain",
+     "Small treats"
+    ]
+   },
+   {
+    "name": "Litter",
+    "items": [
+     "Low-sided litter box",
+     "Unscented litter",
+     "Scoop and liners",
+     "Enzyme cleaner"
+    ]
+   },
+   {
+    "name": "Comfort & play",
+    "items": [
+     "Soft bed or box",
+     "Scratching post",
+     "Wand toy",
+     "A hiding spot"
+    ]
+   },
+   {
+    "name": "Health & safety",
+    "items": [
+     "Sturdy carrier",
+     "Brush and nail clippers",
+     "Microchip and ID",
+     "First vet visit booked"
+    ]
+   }
+  ],
+  "file": "pc-w1-05-new-kitten-checklist-16"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "Frozen *Pumpkin Yogurt* Dog Treats",
+  "subtitle": "3 ingredients and no baking at all.",
+  "chips": [
+   [
+    "Prep",
+    "5 min"
+   ],
+   [
+    "Freeze",
+    "4 hours"
+   ],
+   [
+    "Makes",
+    "about 20"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "1",
+    "cup plain unsweetened yogurt (no xylitol)"
+   ],
+   [
+    "½",
+    "cup canned pure pumpkin"
+   ],
+   [
+    "1",
+    "tbsp peanut butter, xylitol-free (optional)"
+   ]
+  ],
+  "steps": [
+   "Whisk everything until smooth",
+   "Spoon into a silicone mould or ice cube tray",
+   "Freeze *4 hours* until solid",
+   "Serve *1–2 cubes* at a time",
+   "Keep frozen in a sealed bag up to *2 months*"
+  ],
+  "note": "Dairy can upset some dogs’ tummies: start with one cube.",
+  "file": "pc-w1-06-frozen-pumpkin-yogurt-dog-treats"
+ },
+ {
+  "layout": "tips",
+  "category": "diy",
+  "art": "yarn",
+  "title": "*Homemade Cat Toys* From Things You Have",
+  "subtitle": "8 free DIY toys your cat will love.",
+  "tips": [
+   [
+    "Toilet roll treat puzzle",
+    "Fold the ends shut, poke holes and add a few treats."
+   ],
+   [
+    "Paper bag hideout",
+    "Cut the handles off first so heads can’t get stuck."
+   ],
+   [
+    "Cardboard box fort",
+    "Cut two doorways and add a soft blanket inside."
+   ],
+   [
+    "Sock kicker",
+    "Fill an old sock with fabric scraps and catnip; sew it shut."
+   ],
+   [
+    "Ping-pong ball chase",
+    "Drop a ball in an empty tub or a dry bathtub."
+   ],
+   [
+    "Muffin tin game",
+    "Hide treats in the cups under paper balls."
+   ],
+   [
+    "Crinkle ball",
+    "Scrunch a sheet of paper into a tight ball."
+   ],
+   [
+    "Fabric wand",
+    "A stick with a fabric strip: put it away after play."
+   ]
+  ],
+  "note": "Never leave string, ribbon, hair ties or rubber bands out: cats can swallow them.",
+  "file": "pc-w1-07-homemade-cat-toys"
+ },
+ {
+  "layout": "checklist",
+  "category": "dogcare",
+  "art": "puppy",
+  "title": "Dog Health *Checklist*",
+  "subtitle": "A 5-minute check to do at home every week.",
+  "groups": [
+   {
+    "name": "Eyes & ears",
+    "items": [
+     "Eyes bright, no discharge",
+     "Ears clean, no smell"
+    ]
+   },
+   {
+    "name": "Mouth",
+    "items": [
+     "Gums pink and moist",
+     "No broken teeth or bad breath"
+    ]
+   },
+   {
+    "name": "Skin & coat",
+    "items": [
+     "No fleas, ticks or bald spots",
+     "No new lumps or bumps"
+    ]
+   },
+   {
+    "name": "Paws",
+    "items": [
+     "Nails short, no cracks",
+     "No cuts between the pads"
+    ]
+   },
+   {
+    "name": "Every day",
+    "items": [
+     "Eating and drinking as usual",
+     "Normal poop and pee",
+     "Usual energy",
+     "Calm breathing at rest"
+    ]
+   }
+  ],
+  "file": "pc-w1-08-dog-health-checklist"
+ },
+ {
+  "layout": "safelist",
+  "category": "christmas",
+  "art": "bowl",
+  "title": "Christmas *Dog Food* Guide",
+  "subtitle": "What’s safe to share from the holiday table.",
+  "safeTitle": "Safe small bites",
+  "safe": [
+   {
+    "name": "Plain turkey",
+    "tip": "no skin, no bones"
+   },
+   {
+    "name": "Plain green beans"
+   },
+   {
+    "name": "Carrots"
+   },
+   {
+    "name": "Plain pumpkin"
+   },
+   {
+    "name": "Apple slices",
+    "tip": "no core or seeds"
+   },
+   {
+    "name": "Blueberries"
+   }
+  ],
+  "neverTitle": "Never",
+  "never": [
+   {
+    "name": "Chocolate"
+   },
+   {
+    "name": "Grapes, raisins",
+    "tip": "mince pies, fruitcake"
+   },
+   {
+    "name": "Onions and garlic",
+    "tip": "stuffing, gravy"
+   },
+   {
+    "name": "Cooked bones"
+   },
+   {
+    "name": "Xylitol sweets and gum"
+   },
+   {
+    "name": "Alcohol"
+   }
+  ],
+  "carefulTitle": "Only a little",
+  "careful": [
+   {
+    "name": "Ham, turkey skin",
+    "tip": "fatty foods upset tummies"
+   },
+   {
+    "name": "Cheese",
+    "tip": "a tiny bit"
+   },
+   {
+    "name": "Plain bread",
+    "tip": "one bite"
+   }
+  ],
+  "note": "Ate something on the never list? Call your vet or ASPCA Poison Control (888) 426-4435.",
+  "file": "pc-w1-09-christmas-dog-food-guide"
+ },
+ {
+  "layout": "tips",
+  "category": "training",
+  "art": "puppy",
+  "title": "How to Stop *Puppy Biting*",
+  "subtitle": "8 calm steps that work with teething puppies.",
+  "tips": [
+   [
+    "Have a toy ready",
+    "Swap your fingers for a chew toy, every single time."
+   ],
+   [
+    "Pause the fun",
+    "Teeth on skin? Stop and go still for 10 seconds."
+   ],
+   [
+    "Walk away if needed",
+    "Still biting? Leave for 30 seconds, then come back calm."
+   ],
+   [
+    "Reward a soft mouth",
+    "Praise and treat gentle play and calm licks."
+   ],
+   [
+    "Plenty of naps",
+    "Tired puppies bite more: they need 18–20 hours of sleep."
+   ],
+   [
+    "Chill the chews",
+    "A cold, wet washcloth soothes teething gums."
+   ],
+   [
+    "Never hit",
+    "It scares puppies and can make biting worse."
+   ],
+   [
+    "Same rules for everyone",
+    "Everyone at home reacts the same way."
+   ]
+  ],
+  "note": "Most puppies mouth much less by about 6 months with steady, kind practice.",
+  "file": "pc-w1-10-stop-puppy-biting"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "*Sweet Potato* Dog Chews",
+  "subtitle": "1 ingredient, baked low and slow until chewy.",
+  "chips": [
+   [
+    "Prep",
+    "10 min"
+   ],
+   [
+    "Bake",
+    "2½–3 hours"
+   ],
+   [
+    "Makes",
+    "about 30"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "2",
+    "medium sweet potatoes, washed"
+   ],
+   [
+    "–",
+    "no oil, salt or spices"
+   ]
+  ],
+  "steps": [
+   "Heat oven to *250°F (120°C)*; line 2 trays",
+   "Slice the sweet potatoes *¼ inch (6 mm)* thick",
+   "Lay the slices flat, not touching",
+   "Bake *2½–3 hours*, flipping halfway",
+   "Cool on the tray until firm and chewy",
+   "Fridge, in a sealed jar, up to *2 weeks*"
+  ],
+  "note": "Thicker slices stay softer: good for older dogs and puppies.",
+  "file": "pc-w1-11-sweet-potato-dog-chews"
+ },
+ {
+  "layout": "names",
+  "category": "names",
+  "art": "puppy",
+  "title": "*Boy Dog Names*: 36 Cute Ideas",
+  "subtitle": "Classic, foodie and unique names for your new boy.",
+  "groups": [
+   {
+    "name": "Classic",
+    "items": [
+     "Max",
+     "Charlie",
+     "Cooper",
+     "Buddy",
+     "Milo",
+     "Teddy",
+     "Rocky",
+     "Duke",
+     "Bear",
+     "Oliver",
+     "Jack",
+     "Leo"
+    ]
+   },
+   {
+    "name": "Foodie",
+    "items": [
+     "Biscuit",
+     "Waffles",
+     "Pretzel",
+     "Bagel",
+     "Nacho",
+     "Taco",
+     "Peanut",
+     "Mochi",
+     "Bean",
+     "Pickles",
+     "Chip",
+     "Toast"
+    ]
+   },
+   {
+    "name": "Unique",
+    "items": [
+     "Finn",
+     "Ziggy",
+     "Atlas",
+     "Bruno",
+     "Otis",
+     "Rocco",
+     "Koda",
+     "Apollo",
+     "Moose",
+     "Winston",
+     "Murphy",
+     "Gus"
+    ]
+   }
+  ],
+  "note": "Tip: say the name once, then treat when he looks at you.",
+  "file": "pc-w1-12-boy-dog-names"
+ },
+ {
+  "layout": "tips",
+  "category": "diy",
+  "art": "puppy",
+  "title": "*Dog Enrichment* Ideas",
+  "subtitle": "8 easy brain games for busy or rainy days.",
+  "tips": [
+   [
+    "Snuffle mat",
+    "Hide kibble in a fleece mat and let them sniff it out."
+   ],
+   [
+    "Muffin tin puzzle",
+    "Treats in the cups, tennis balls on top."
+   ],
+   [
+    "Towel burrito",
+    "Roll treats inside an old towel to unroll."
+   ],
+   [
+    "Frozen lick mat",
+    "Spread plain yogurt or pumpkin; freeze 1 hour."
+   ],
+   [
+    "Find it!",
+    "Hide treats around one room, then say “find it”."
+   ],
+   [
+    "Sniff walk",
+    "Let them sniff at their own pace for 10 minutes."
+   ],
+   [
+    "Box shred",
+    "Treats in a cardboard box to rip open, supervised."
+   ],
+   [
+    "Scatter feeding",
+    "Toss part of a meal on the grass to forage."
+   ]
+  ],
+  "note": "Use part of their daily food so brain games don’t add extra calories.",
+  "file": "pc-w1-13-dog-enrichment-ideas"
+ },
+ {
+  "layout": "checklist",
+  "category": "dogcare",
+  "art": "puppy",
+  "title": "Dog *Essentials* Checklist",
+  "subtitle": "Everything to have ready for a new dog or puppy.",
+  "groups": [
+   {
+    "name": "Walks",
+    "items": [
+     "Collar with ID tag",
+     "Leash",
+     "Harness",
+     "Poop bags"
+    ]
+   },
+   {
+    "name": "Home",
+    "items": [
+     "Crate or pen",
+     "Bed and blanket",
+     "Food and water bowls",
+     "Baby gate"
+    ]
+   },
+   {
+    "name": "Food & treats",
+    "items": [
+     "Food (ask your vet)",
+     "Small training treats",
+     "Chew toys"
+    ]
+   },
+   {
+    "name": "Care",
+    "items": [
+     "Brush",
+     "Nail clippers",
+     "Dog shampoo",
+     "Enzyme cleaner",
+     "Vet records"
+    ]
+   }
+  ],
+  "file": "pc-w1-14-dog-essentials-checklist"
+ },
+ {
+  "layout": "tips",
+  "category": "kitten",
+  "art": "kitten",
+  "title": "*Kitten Care* Tips for the First Weeks",
+  "subtitle": "8 simple rules for a happy, healthy start.",
+  "tips": [
+   [
+    "Start in one room",
+    "Food, water, litter and a bed in one quiet room."
+   ],
+   [
+    "Keep the same food",
+    "Change slowly over 7–10 days to avoid upsets."
+   ],
+   [
+    "Small meals, often",
+    "Young kittens usually eat 3–4 times a day."
+   ],
+   [
+    "Litter near, not next to food",
+    "Cats don’t like eating beside their toilet."
+   ],
+   [
+    "Play twice a day",
+    "10–15 minutes with a wand toy, never your hands."
+   ],
+   [
+    "Handle gently daily",
+    "Paws, ears and mouth: vet visits get easier."
+   ],
+   [
+    "Book the vet early",
+    "A check-up, vaccines and a parasite plan."
+   ],
+   [
+    "Let them sleep",
+    "Kittens can sleep 18–20 hours a day."
+   ]
+  ],
+  "file": "pc-w1-15-kitten-care-tips"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "2-Ingredient *Banana Oat* Dog Cookies",
+  "subtitle": "No eggs, no sugar, ready in 25 minutes.",
+  "chips": [
+   [
+    "Prep",
+    "10 min"
+   ],
+   [
+    "Bake",
+    "12–15 min"
+   ],
+   [
+    "Makes",
+    "about 20"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "1",
+    "large ripe banana, mashed"
+   ],
+   [
+    "1",
+    "cup oat flour (blended rolled oats)"
+   ]
+  ],
+  "steps": [
+   "Heat oven to *350°F (175°C)*; line a tray",
+   "Mash the banana until smooth",
+   "Stir in the oat flour to a soft dough",
+   "Roll *¼ inch* thick and cut small shapes",
+   "Bake *12–15 min* until firm",
+   "Cool; fridge in a sealed box up to *1 week*"
+  ],
+  "note": "Dough too sticky? Add oat flour a spoonful at a time.",
+  "file": "pc-w1-16-banana-oat-dog-cookies"
+ },
+ {
+  "layout": "tips",
+  "category": "christmas",
+  "art": "tree",
+  "title": "*Christmas Photo* Ideas With Dogs",
+  "subtitle": "8 easy tips for cute holiday pictures at home.",
+  "tips": [
+   [
+    "Window light",
+    "Shoot next to a bright window, no flash."
+   ],
+   [
+    "Get down low",
+    "Hold the camera at your dog’s eye level."
+   ],
+   [
+    "Treat above the lens",
+    "Your dog will look straight at the camera."
+   ],
+   [
+    "Burst mode",
+    "Take lots of shots and keep the best one."
+   ],
+   [
+    "Cozy tree corner",
+    "A blanket by the tree, soft lights behind."
+   ],
+   [
+    "Matching pyjamas",
+    "The whole family in the same plaid."
+   ],
+   [
+    "Props for seconds",
+    "A Santa hat only briefly, if your dog is relaxed."
+   ],
+   [
+    "Short and sweet",
+    "5 minutes, lots of praise, then playtime."
+   ]
+  ],
+  "note": "Keep lights, cords and ornaments out of chewing reach during the shoot.",
+  "file": "pc-w1-17-christmas-picture-ideas-dogs"
+ },
+ {
+  "layout": "tips",
+  "category": "training",
+  "art": "puppy",
+  "title": "How to Stop Your Dog *Jumping*",
+  "subtitle": "8 kind steps for calm hellos.",
+  "tips": [
+   [
+    "Turn away",
+    "Paws up? Turn your back and fold your arms."
+   ],
+   [
+    "Reward four on the floor",
+    "Treat the moment all four paws are down."
+   ],
+   [
+    "Teach sit to say hello",
+    "Sit becomes the way to get attention."
+   ],
+   [
+    "Keep hellos calm",
+    "Low-key greetings keep excitement low."
+   ],
+   [
+    "Leash at the door",
+    "Step on the leash when guests arrive."
+   ],
+   [
+    "Ask guests to help",
+    "Pet only after a sit."
+   ],
+   [
+    "Practise daily",
+    "5 minutes of door practice every day."
+   ],
+   [
+    "Everyone, every time",
+    "One person allowing jumps undoes the work."
+   ]
+  ],
+  "file": "pc-w1-18-stop-dog-jumping"
+ },
+ {
+  "layout": "tips",
+  "category": "diy",
+  "art": "puppy",
+  "title": "*DIY Dog Toys* From Old Clothes",
+  "subtitle": "6 cheap, easy toys to make in minutes.",
+  "tips": [
+   [
+    "T-shirt tug",
+    "Cut an old T-shirt into 3 strips and braid them tight."
+   ],
+   [
+    "Tennis ball sock",
+    "Knot a ball inside a long sock for throwing."
+   ],
+   [
+    "Towel knot rope",
+    "Twist an old towel and knot both ends."
+   ],
+   [
+    "Frozen washcloth",
+    "Soak, twist and freeze: great for teething puppies."
+   ],
+   [
+    "Denim tug",
+    "Braid strips of old jeans for a tougher chew."
+   ],
+   [
+    "Bottle crunch",
+    "An empty bottle in a sock, cap and ring removed."
+   ]
+  ],
+  "note": "Supervise homemade toys and throw them out once they start to tear.",
+  "file": "pc-w1-19-diy-dog-toys"
+ },
+ {
+  "layout": "names",
+  "category": "names",
+  "art": "kitten",
+  "title": "*Cat Names*: 36 Cute Ideas",
+  "subtitle": "Sweet, classic and unique names for boys and girls.",
+  "groups": [
+   {
+    "name": "Cute",
+    "items": [
+     "Mochi",
+     "Pumpkin",
+     "Peanut",
+     "Bean",
+     "Pickle",
+     "Muffin",
+     "Toffee",
+     "Pebble",
+     "Button",
+     "Waffle",
+     "Cupcake",
+     "Noodle"
+    ]
+   },
+   {
+    "name": "Classic",
+    "items": [
+     "Oliver",
+     "Luna",
+     "Leo",
+     "Simba",
+     "Chloe",
+     "Lily",
+     "Bella",
+     "Tiger",
+     "Smokey",
+     "Oscar",
+     "Felix",
+     "Nala"
+    ]
+   },
+   {
+    "name": "Unique",
+    "items": [
+     "Mango",
+     "Zelda",
+     "Pixel",
+     "Fig",
+     "Saffron",
+     "Bowie",
+     "Nova",
+     "Pippin",
+     "Tofu",
+     "Basil",
+     "Kiwi",
+     "Onyx"
+    ]
+   }
+  ],
+  "note": "Tip: cats respond best to names with a clear “ee” sound, like Mochi or Kiwi.",
+  "file": "pc-w1-20-cat-names"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "*Dog Ice Cream*: 3 Ingredients",
+  "subtitle": "Banana peanut butter, no churning needed.",
+  "chips": [
+   [
+    "Prep",
+    "5 min"
+   ],
+   [
+    "Freeze",
+    "4–6 hours"
+   ],
+   [
+    "Makes",
+    "4 small cups"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "2",
+    "cups plain unsweetened yogurt (no xylitol)"
+   ],
+   [
+    "1",
+    "ripe banana"
+   ],
+   [
+    "2",
+    "tbsp peanut butter, xylitol-free"
+   ]
+  ],
+  "steps": [
+   "Blend everything until smooth",
+   "Pour into small paper cups or a mould",
+   "Freeze *4–6 hours*",
+   "Let it soften *5 minutes* before serving",
+   "Serve one small cup at a time",
+   "Keeps frozen up to *2 months*"
+  ],
+  "note": "Dairy can upset some dogs: try a little first. Check every peanut butter label for xylitol: it is toxic to dogs.",
+  "file": "pc-w1-21-dog-ice-cream"
+ },
+ {
+  "layout": "schedule",
+  "category": "dogcare",
+  "art": "puppy",
+  "title": "Daily *Dog Care* Routine",
+  "subtitle": "A simple rhythm from morning to bedtime.",
+  "rows": [
+   {
+    "age": "AM",
+    "unit": "morning",
+    "points": [
+     "Potty break right away",
+     "*Breakfast*, measured",
+     "20–30 minute walk"
+    ]
+   },
+   {
+    "age": "Noon",
+    "unit": "midday",
+    "points": [
+     "Potty break and fresh water",
+     "*10 minutes* of training games"
+    ]
+   },
+   {
+    "age": "PM",
+    "unit": "afternoon",
+    "points": [
+     "Play or a sniff walk",
+     "Quiet nap time"
+    ]
+   },
+   {
+    "age": "Eve",
+    "unit": "evening",
+    "points": [
+     "*Dinner*, measured",
+     "Walk and potty break",
+     "Brush and paw check"
+    ]
+   },
+   {
+    "age": "Bed",
+    "unit": "bedtime",
+    "points": [
+     "Last potty break",
+     "Calm cuddle, then sleep"
+    ]
+   }
+  ],
+  "note": "Puppies need more potty breaks: about every 1–2 hours when they are young.",
+  "file": "pc-w1-22-daily-dog-care-routine"
+ },
+ {
+  "layout": "tips",
+  "category": "kitten",
+  "art": "kitten",
+  "title": "*Litter Box Training* a Kitten",
+  "subtitle": "8 easy tips for a clean start.",
+  "tips": [
+   [
+    "Low-sided box",
+    "Easy for little legs to climb into."
+   ],
+   [
+    "Unscented litter",
+    "Non-clumping is safer for very young kittens."
+   ],
+   [
+    "Quiet spot",
+    "Away from food, noise and busy doorways."
+   ],
+   [
+    "After meals and naps",
+    "Gently place your kitten in the box."
+   ],
+   [
+    "Scoop every day",
+    "Cats avoid a dirty box."
+   ],
+   [
+    "One box per cat, plus one",
+    "Two kittens? Three boxes."
+   ],
+   [
+    "Never punish accidents",
+    "Clean them with an enzyme cleaner."
+   ],
+   [
+    "Praise quietly",
+    "A calm “good kitty” when they use it."
+   ]
+  ],
+  "note": "Still having accidents? Ask your vet to rule out a health problem.",
+  "file": "pc-w1-23-litter-box-training-kittens"
+ },
+ {
+  "layout": "tips",
+  "category": "christmas",
+  "art": "kitten",
+  "title": "Cat *Christmas*: 8 Calm Tips",
+  "subtitle": "A happy, stress-free holiday for your cat.",
+  "tips": [
+   [
+    "Keep the routine",
+    "Meals and play at the usual times."
+   ],
+   [
+    "A quiet room",
+    "Bed, water, litter and a hiding spot away from guests."
+   ],
+   [
+    "No lilies",
+    "Lilies are deadly to cats, even pollen and vase water."
+   ],
+   [
+    "Ribbon away",
+    "Tidy ribbon and string as gifts are opened."
+   ],
+   [
+    "Safe gifts",
+    "A wand toy, catnip mouse or a new box."
+   ],
+   [
+    "Medicines shut away",
+    "Ask guests to keep bags closed."
+   ],
+   [
+    "Window watching",
+    "A perch by the window keeps them busy."
+   ],
+   [
+    "Let them come to you",
+    "No picking up a shy cat."
+   ]
+  ],
+  "file": "pc-w1-24-cat-christmas-calm"
+ },
+ {
+  "layout": "tips",
+  "category": "training",
+  "art": "puppy",
+  "title": "8 Basic *Dog Commands*",
+  "subtitle": "One simple step to teach each one.",
+  "marks": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "tips": [
+   [
+    "Name",
+    "Say it once; treat when they look at you."
+   ],
+   [
+    "Sit",
+    "Lure a treat over the nose; reward when the bottom lands."
+   ],
+   [
+    "Down",
+    "From a sit, lower the treat between the paws."
+   ],
+   [
+    "Stay",
+    "Start with 1 second and 1 step back."
+   ],
+   [
+    "Come",
+    "Say it happily, back away, reward big."
+   ],
+   [
+    "Leave it",
+    "Cover a treat; reward when they back off."
+   ],
+   [
+    "Drop it",
+    "Trade the toy for a treat, then give it back."
+   ],
+   [
+    "Place",
+    "Guide them onto a mat and reward calm."
+   ]
+  ],
+  "note": "Keep sessions to 5 minutes and always end on a win.",
+  "file": "pc-w1-25-basic-dog-commands"
+ },
+ {
+  "layout": "tips",
+  "category": "diy",
+  "art": "kitten",
+  "title": "Indoor *Cat Enrichment* Ideas",
+  "subtitle": "8 easy ways to keep an indoor cat happy.",
+  "tips": [
+   [
+    "Window perch",
+    "Bird and squirrel TV, all day long."
+   ],
+   [
+    "Wand play twice a day",
+    "10–15 minutes of chase and pounce."
+   ],
+   [
+    "Food puzzles",
+    "Make meals a little hunt."
+   ],
+   [
+    "Boxes and bags",
+    "Handles cut off, new box every week."
+   ],
+   [
+    "Cat grass",
+    "A safe green to nibble."
+   ],
+   [
+    "Rotate the toys",
+    "Swap toys weekly so they feel new."
+   ],
+   [
+    "Climb high",
+    "A cat tree or wall shelves."
+   ],
+   [
+    "Hide-and-seek treats",
+    "A few treats around the room."
+   ]
+  ],
+  "note": "Ten minutes of play before meals mimics a hunt, eat, sleep rhythm.",
+  "file": "pc-w1-26-indoor-cat-enrichment"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "*Peanut Butter* Dog Biscuits",
+  "subtitle": "4 ingredients, about 40 crunchy treats.",
+  "chips": [
+   [
+    "Prep",
+    "15 min"
+   ],
+   [
+    "Bake",
+    "18–20 min"
+   ],
+   [
+    "Makes",
+    "about 40"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "2",
+    "cups whole wheat flour"
+   ],
+   [
+    "½",
+    "cup peanut butter, xylitol-free"
+   ],
+   [
+    "1",
+    "egg"
+   ],
+   [
+    "½",
+    "cup water, plus more if needed"
+   ]
+  ],
+  "steps": [
+   "Heat oven to *350°F (175°C)*; line a tray",
+   "Mix the flour, peanut butter and egg",
+   "Add water a little at a time to a firm dough",
+   "Roll *¼ inch* thick and cut shapes",
+   "Bake *18–20 min* until firm",
+   "Cool; jar 1 week, freezer *3 months*"
+  ],
+  "note": "Check every peanut butter label for xylitol: it is toxic to dogs.",
+  "file": "pc-w1-27-peanut-butter-dog-biscuits"
+ },
+ {
+  "layout": "tips",
+  "category": "dogcare",
+  "art": "puppy",
+  "title": "Winter *Dog Care* Tips",
+  "subtitle": "8 ways to keep your dog safe in the cold.",
+  "tips": [
+   [
+    "Wipe paws after walks",
+    "Road salt stings and is harmful if licked."
+   ],
+   [
+    "Paw balm",
+    "A thin layer protects pads on icy days."
+   ],
+   [
+    "A coat for small dogs",
+    "Small and short-haired dogs lose heat fast."
+   ],
+   [
+    "Shorter walks in deep cold",
+    "Lifting paws or shivering? Head home."
+   ],
+   [
+    "Antifreeze alert",
+    "Sweet-tasting and very toxic: wipe up drips."
+   ],
+   [
+    "Warm bed off the floor",
+    "Away from drafts and cold tiles."
+   ],
+   [
+    "Never leave them in the car",
+    "Cars get dangerously cold too."
+   ],
+   [
+    "Keep ID tags on",
+    "Snow hides scents, so dogs get lost more easily."
+   ]
+  ],
+  "note": "Shivering, whining or slowing down? Go inside and warm up.",
+  "file": "pc-w1-28-winter-dog-care"
+ }
+]
