@@ -1,0 +1,553 @@
+[
+ {
+  "file": "gh-w10-01.png",
+  "format": "quote",
+  "variant": "sage",
+  "kicker": "Affirmations",
+  "headline": "I can say no kindly and still care deeply.",
+  "footerRight": "Save for Friday"
+ },
+ {
+  "file": "gh-w10-02.png",
+  "format": "list",
+  "variant": "",
+  "kicker": "Self care ideas",
+  "headline": "10 Quiet Breaks for a Busy Holiday Week",
+  "footerRight": "Save for Friday",
+  "items": [
+   "Sit down with a warm drink",
+   "Step outside for five minutes",
+   "Play one favourite song",
+   "Stretch your neck and shoulders",
+   "Put your phone in a drawer",
+   "Eat something unhurried",
+   "Wash your face with warm water",
+   "Look out the window",
+   "Text one kind friend",
+   "Close your eyes for a moment"
+  ]
+ },
+ {
+  "file": "gh-w10-03.png",
+  "format": "check",
+  "variant": "",
+  "kicker": "Self care night",
+  "headline": "A Cozy Night to Start the Holidays",
+  "footerRight": "Save for tonight",
+  "items": [
+   "Change into comfy clothes",
+   "Switch on the soft lights",
+   "Make an easy supper",
+   "Write tomorrow's top three",
+   "Put the to-do list away",
+   "Take a warm shower",
+   "Pick a comfort film",
+   "Wrap up in a blanket",
+   "Head to bed unhurried"
+  ]
+ },
+ {
+  "file": "gh-w10-04.png",
+  "format": "list",
+  "variant": "",
+  "kicker": "Gratitude journal prompts",
+  "headline": "10 Gratitude Prompts About Your People",
+  "footerRight": "Save for Friday",
+  "items": [
+   "Who made you laugh lately?",
+   "Who checked in on you?",
+   "Who taught you something?",
+   "Whose company feels easy?",
+   "A kind thing a stranger did:",
+   "Who believed in you this year?",
+   "A memory with an old friend:",
+   "Who do you miss, and why?",
+   "What did someone do quietly?",
+   "Who could you thank today?"
+  ]
+ },
+ {
+  "file": "gh-w10-05.png",
+  "format": "promo",
+  "variant": "dark",
+  "kicker": "Self care checklist",
+  "headline": "A Self-Care Checklist for the Break",
+  "footerRight": "Save for Friday",
+  "sub": "Tick one small thing at a time.",
+  "chips": [
+   "Before you start",
+   "Your 30 small things",
+   "Mood and energy tracker",
+   "Check in with yourself"
+  ]
+ },
+ {
+  "file": "gh-w10-06.png",
+  "format": "list",
+  "variant": "",
+  "kicker": "Vision board ideas",
+  "headline": "12 Everyday Joys to Picture in 2027",
+  "footerRight": "Save for later",
+  "items": [
+   "A slow breakfast",
+   "A walk with a good view",
+   "A stack of library books",
+   "A tidy, cozy corner",
+   "Dinner with friends",
+   "Fresh flowers on the table",
+   "A day with no alarm",
+   "Hands in a creative project",
+   "A packed picnic",
+   "A restful bedroom",
+   "A small trip nearby",
+   "Someone laughing"
+  ]
+ },
+ {
+  "file": "gh-w10-07.png",
+  "format": "quote",
+  "variant": "apricot",
+  "kicker": "Self love affirmations",
+  "headline": "I can be on my own side, even after mistakes.",
+  "footerRight": "Save for later"
+ },
+ {
+  "file": "gh-w10-08.png",
+  "format": "check",
+  "variant": "",
+  "kicker": "Self care day",
+  "headline": "A Slow Saturday for Winter",
+  "footerRight": "Save for later",
+  "items": [
+   "Open the curtains wide",
+   "Have a proper breakfast",
+   "Walk while it is light",
+   "Tidy one small spot",
+   "Call someone you like",
+   "Make something with your hands",
+   "Leave one hour unplanned",
+   "End with an early evening"
+  ]
+ },
+ {
+  "file": "gh-w10-09.png",
+  "format": "list",
+  "variant": "",
+  "kicker": "Habit tracker ideas",
+  "headline": "12 Gentle Habits for the Holidays",
+  "footerRight": "Save for later",
+  "items": [
+   "A glass of water on waking",
+   "Ten minutes of daylight",
+   "Two pages of a book",
+   "One thank-you",
+   "A short walk",
+   "Five-minute tidy",
+   "Something green on the plate",
+   "One screen-free meal",
+   "A stretch before bed",
+   "One line in a journal",
+   "A message to a friend",
+   "A real pause"
+  ]
+ },
+ {
+  "file": "gh-w10-10.png",
+  "format": "promo",
+  "variant": "light",
+  "kicker": "Self care planner",
+  "headline": "Plan a Softer End to Your Year",
+  "footerRight": "Save for later",
+  "sub": "Free pages to print this weekend.",
+  "chips": [
+   "Before you start",
+   "Your 30 small things",
+   "Mood and energy tracker",
+   "Check in with yourself"
+  ]
+ },
+ {
+  "file": "gh-w10-11.png",
+  "format": "quote",
+  "variant": "green",
+  "kicker": "Self care quotes",
+  "headline": "Doing less can still make it lovely.",
+  "footerRight": "Save for later"
+ },
+ {
+  "file": "gh-w10-12.png",
+  "format": "check",
+  "variant": "pink",
+  "kicker": "Self care sunday",
+  "headline": "A Gentle Reset Before Holiday Week",
+  "footerRight": "Save for later",
+  "items": [
+   "Look over the week's plans",
+   "Cross off one non-essential",
+   "Prep one easy meal",
+   "Do one load of laundry",
+   "Set out comfy clothes",
+   "Ask for help with one task",
+   "Book a quiet half hour",
+   "Take a slow bath or shower",
+   "Charge your phone elsewhere",
+   "Go to bed a little early"
+  ]
+ },
+ {
+  "file": "gh-w10-13.png",
+  "format": "list",
+  "variant": "",
+  "kicker": "Journal prompts for self growth",
+  "headline": "What Has This Year Taught You?",
+  "footerRight": "Save for later",
+  "items": [
+   "What got easier this year?",
+   "What did you try for once?",
+   "Where did you speak up?",
+   "What did you stop forcing?",
+   "A mistake that taught you:",
+   "What are you better at now?",
+   "What surprised you about you?",
+   "What boundary helped?",
+   "What is still in progress?",
+   "What will you keep practising?"
+  ]
+ },
+ {
+  "file": "gh-w10-14.png",
+  "format": "quote",
+  "variant": "sage",
+  "kicker": "Gratitude affirmations",
+  "headline": "Small good things still count today.",
+  "footerRight": "Save for tonight"
+ },
+ {
+  "file": "gh-w10-15.png",
+  "format": "promo",
+  "variant": "dark",
+  "kicker": "Habit tracker printable",
+  "headline": "A 30-Day Tracker to Start Any Time",
+  "footerRight": "Save for later",
+  "sub": "Start today or save it for January.",
+  "chips": [
+   "Before you start",
+   "Your 30 small things",
+   "Mood and energy tracker",
+   "Check in with yourself"
+  ]
+ },
+ {
+  "file": "gh-w10-16.png",
+  "format": "quote",
+  "variant": "apricot",
+  "kicker": "Morning affirmations",
+  "headline": "Like the light, I can return slowly.",
+  "footerRight": "Save for later"
+ },
+ {
+  "file": "gh-w10-17.png",
+  "format": "list",
+  "variant": "",
+  "kicker": "Morning journal prompts",
+  "headline": "10 Questions for the Shortest Day",
+  "footerRight": "Save for later",
+  "items": [
+   "How do you feel this morning?",
+   "What can you set down now?",
+   "What do you hope will grow?",
+   "Where do you find warmth?",
+   "What helped on dark days?",
+   "What deserves more time?",
+   "What can wait until January?",
+   "One small light in your week:",
+   "Who would you like to see?",
+   "Your word for this winter:"
+  ]
+ },
+ {
+  "file": "gh-w10-18.png",
+  "format": "check",
+  "variant": "",
+  "kicker": "Winter self-care",
+  "headline": "Mark the Shortest Day Gently",
+  "footerRight": "Save for later",
+  "items": [
+   "Step into the midday light",
+   "Open every curtain",
+   "Eat something warm",
+   "Put on your softest layer",
+   "Light a candle at dusk",
+   "Make a comforting drink",
+   "Write one hope for spring",
+   "Watch the evening sky",
+   "Rest without apologising"
+  ]
+ },
+ {
+  "file": "gh-w10-19.png",
+  "format": "list",
+  "variant": "",
+  "kicker": "Night journal prompts",
+  "headline": "10 Prompts for the Longest Night",
+  "footerRight": "Save for tonight",
+  "items": [
+   "What kept you warm today?",
+   "What felt heavy?",
+   "What can rest until morning?",
+   "A sound you liked today:",
+   "What are you proud of?",
+   "What did you need more of?",
+   "Who crossed your mind?",
+   "What can you forgive?",
+   "What are you hoping for?",
+   "Goodnight words to yourself:"
+  ]
+ },
+ {
+  "file": "gh-w10-20.png",
+  "format": "promo",
+  "variant": "light",
+  "kicker": "Self care night routine",
+  "headline": "Check In With Yourself Tonight",
+  "footerRight": "Save for tonight",
+  "sub": "Free pages to keep by your bed.",
+  "chips": [
+   "Before you start",
+   "Your 30 small things",
+   "Mood and energy tracker",
+   "Check in with yourself"
+  ]
+ },
+ {
+  "file": "gh-w10-21.png",
+  "format": "list",
+  "variant": "",
+  "kicker": "Vision board",
+  "headline": "Start With a Feeling for 2027",
+  "footerRight": "Save for later",
+  "items": [
+   "Calm: still water",
+   "Rested: soft white bedding",
+   "Curious: an open map",
+   "Connected: a shared table",
+   "Brave: a new doorway",
+   "Playful: bright paint",
+   "Strong: a hill path",
+   "Creative: busy hands",
+   "Hopeful: new green shoots",
+   "Content: a mug and a window"
+  ]
+ },
+ {
+  "file": "gh-w10-22.png",
+  "format": "quote",
+  "variant": "green",
+  "kicker": "Growth mindset quotes",
+  "headline": "Not knowing yet is where I begin.",
+  "footerRight": "Save for later"
+ },
+ {
+  "file": "gh-w10-23.png",
+  "format": "list",
+  "variant": "",
+  "kicker": "Journal prompts for mental health",
+  "headline": "8 Gentle Prompts for Holiday Stress",
+  "footerRight": "Save for later",
+  "items": [
+   "What feels like a lot right now?",
+   "What is actually yours to do?",
+   "What can be simpler this year?",
+   "Which plan do you dread, and why?",
+   "What would make it easier?",
+   "Who could you ask for help?",
+   "Where can you take a breather?",
+   "What do you need to hear today?"
+  ]
+ },
+ {
+  "file": "gh-w10-24.png",
+  "format": "check",
+  "variant": "",
+  "kicker": "Night routine",
+  "headline": "A Simple Night Routine for Busy Days",
+  "footerRight": "Save for tonight",
+  "items": [
+   "Pick a stop time for chores",
+   "Leave the rest for tomorrow",
+   "Dim the lights",
+   "Set out morning things",
+   "Wash up for bed",
+   "Put your phone to charge",
+   "Take ten quiet minutes",
+   "Think of one good moment"
+  ]
+ },
+ {
+  "file": "gh-w10-25.png",
+  "format": "promo",
+  "variant": "dark",
+  "kicker": "Self care routines",
+  "headline": "Build a Routine That Fits You",
+  "footerRight": "Save for later",
+  "sub": "30 small ideas to choose from.",
+  "chips": [
+   "Before you start",
+   "Your 30 small things",
+   "Mood and energy tracker",
+   "Check in with yourself"
+  ]
+ },
+ {
+  "file": "gh-w10-26.png",
+  "format": "list",
+  "variant": "",
+  "kicker": "New year journal prompts",
+  "headline": "What Will You Carry Into 2027?",
+  "footerRight": "Save for later",
+  "items": [
+   "A habit worth keeping:",
+   "A person to see more often:",
+   "A joy to repeat:",
+   "A worry to leave behind:",
+   "A skill you want to try:",
+   "A place you want to visit:",
+   "Something to do less:",
+   "Something to do more:",
+   "A promise you can keep:",
+   "Your hope for January:"
+  ]
+ },
+ {
+  "file": "gh-w10-27.png",
+  "format": "quote",
+  "variant": "sage",
+  "kicker": "Vision board affirmations",
+  "headline": "My 2027 can bloom season by season.",
+  "footerRight": "Save for later"
+ },
+ {
+  "file": "gh-w10-28.png",
+  "format": "check",
+  "variant": "",
+  "kicker": "Growth mindset",
+  "headline": "Reframe a Hard Moment, Gently",
+  "footerRight": "Save for later",
+  "items": [
+   "Pause and take one breath",
+   "Say what happened, plainly",
+   "Notice how it feels",
+   "Ask: what can I change?",
+   "Ask: what did I learn?",
+   "Add the word 'yet'",
+   "Pick one small next try",
+   "Thank yourself for trying"
+  ]
+ },
+ {
+  "file": "gh-w10-29.png",
+  "format": "list",
+  "variant": "",
+  "kicker": "Self care vision board",
+  "headline": "12 Pictures of Rest for 2027",
+  "footerRight": "Save for later",
+  "items": [
+   "Morning light on a wall",
+   "A quiet reading chair",
+   "Fresh bedsheets",
+   "A steaming mug",
+   "A forest path",
+   "A bath with a towel nearby",
+   "An unhurried breakfast",
+   "A closed laptop",
+   "A sleeping pet",
+   "A garden bench",
+   "A candle at dusk",
+   "An empty calendar square"
+  ]
+ },
+ {
+  "file": "gh-w10-30.png",
+  "format": "promo",
+  "variant": "light",
+  "kicker": "Gratitude journal printable",
+  "headline": "Notice the Good This Christmas Week",
+  "footerRight": "Save for later",
+  "sub": "Free pages. One line is enough.",
+  "chips": [
+   "Before you start",
+   "Your 30 small things",
+   "Mood and energy tracker",
+   "Check in with yourself"
+  ]
+ },
+ {
+  "file": "gh-w10-31.png",
+  "format": "quote",
+  "variant": "apricot",
+  "kicker": "Daily affirmations",
+  "headline": "Today can be imperfect and still be lovely.",
+  "footerRight": "Save for later"
+ },
+ {
+  "file": "gh-w10-32.png",
+  "format": "list",
+  "variant": "",
+  "kicker": "Gratitude journal",
+  "headline": "10 Small Joys to Notice on Christmas Eve",
+  "footerRight": "Save for later",
+  "items": [
+   "Lights in a window",
+   "A familiar song",
+   "Something good cooking",
+   "A message from far away",
+   "Warm socks",
+   "An old story told again",
+   "A quiet street",
+   "Someone's laugh",
+   "A few minutes to yourself",
+   "A bed to come home to"
+  ]
+ },
+ {
+  "file": "gh-w10-33.png",
+  "format": "check",
+  "variant": "",
+  "kicker": "Cozy night routine",
+  "headline": "A Calm Christmas Eve Evening",
+  "footerRight": "Save for tonight",
+  "items": [
+   "Call the to-do list done",
+   "Put on cozy pyjamas",
+   "Make a warm drink",
+   "Turn off the big lights",
+   "Enjoy the glow for a minute",
+   "Read or watch something kind",
+   "Send one loving message",
+   "Get into bed unhurried"
+  ]
+ },
+ {
+  "file": "gh-w10-34.png",
+  "format": "quote",
+  "variant": "green",
+  "kicker": "I am affirmations",
+  "headline": "I am allowed to rest, even with things undone.",
+  "footerRight": "Save for tonight"
+ },
+ {
+  "file": "gh-w10-35.png",
+  "format": "promo",
+  "variant": "dark",
+  "kicker": "Self care",
+  "headline": "A Little Gift for Future You",
+  "footerRight": "Save for later",
+  "sub": "Your free 30-day self-care pages.",
+  "chips": [
+   "Before you start",
+   "Your 30 small things",
+   "Mood and energy tracker",
+   "Check in with yourself"
+  ]
+ }
+]
