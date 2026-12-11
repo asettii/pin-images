@@ -46,7 +46,7 @@ body{background:${C.surface}}
 .pill{display:inline-block;font-weight:800;font-size:26px;letter-spacing:.02em;padding:10px 24px;border-radius:999px}
 .art{position:absolute;top:44px;right:44px;width:230px;height:230px}
 .art svg{width:100%;height:100%}
-h1{font-family:Fraunces,serif;font-weight:700;font-variation-settings:"opsz" 72,"SOFT" 100;font-size:84px;line-height:.98;letter-spacing:-.02em;margin-top:28px;max-width:690px}
+h1{font-family:Fraunces,serif;font-weight:700;font-variation-settings:"opsz" 72,"SOFT" 100;font-size:84px;line-height:.98;letter-spacing:-.02em;margin-top:28px;max-width:650px}
 h1 .wide{display:block;max-width:none}
 .hl{box-shadow:inset 0 -.26em 0 ${C.blush}}
 .sub{font-size:31px;line-height:1.3;color:${C.muted};margin-top:20px;max-width:860px;font-weight:600}
