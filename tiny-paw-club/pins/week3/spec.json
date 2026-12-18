@@ -1,0 +1,1388 @@
+[
+ {
+  "layout": "checklist",
+  "category": "puppy",
+  "art": "puppy",
+  "title": "*Puppy-Proof* Your Home",
+  "subtitle": "Get down to puppy height and check every room.",
+  "groups": [
+   {
+    "name": "Living room",
+    "items": [
+     "Cover or lift cords",
+     "Shoes and toys away",
+     "Block gaps behind sofas",
+     "Batteries out of reach"
+    ]
+   },
+   {
+    "name": "Kitchen",
+    "items": [
+     "Bin with a locking lid",
+     "Chocolate and grapes up high",
+     "Cleaners behind a latch",
+     "Handbags off the floor"
+    ]
+   },
+   {
+    "name": "Hall & bathroom",
+    "items": [
+     "Baby gate on the stairs",
+     "Toilet lid down",
+     "Medicines locked away",
+     "Laundry off the floor"
+    ]
+   },
+   {
+    "name": "Garden",
+    "items": [
+     "No gaps in the fence",
+     "Toxic plants removed",
+     "Slug bait and tools away",
+     "Pond or pool covered"
+    ]
+   }
+  ],
+  "file": "pc-w3-01-puppy-proof-home"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "Soft *Pumpkin* Oat Cookies",
+  "subtitle": "No flour, no rolling pin, 3 ingredients.",
+  "chips": [
+   [
+    "Prep",
+    "10 min"
+   ],
+   [
+    "Bake",
+    "15–18 min"
+   ],
+   [
+    "Makes",
+    "about 24"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "1",
+    "cup pure pumpkin purée"
+   ],
+   [
+    "2",
+    "cups plain rolled oats"
+   ],
+   [
+    "1",
+    "egg"
+   ]
+  ],
+  "steps": [
+   "Heat oven to *350°F (175°C)*; line a tray",
+   "Whisk the pumpkin and the egg",
+   "Stir in the oats; rest *5 min* to soften",
+   "Scoop *teaspoon-size* balls and flatten",
+   "Bake *15–18 min* until set underneath",
+   "Cool; fridge 5 days, freezer *3 months*"
+  ],
+  "note": "Use pure pumpkin, not pie filling: it has sugar and spices.",
+  "file": "pc-w3-02-soft-pumpkin-oat-cookies"
+ },
+ {
+  "layout": "tips",
+  "category": "diy",
+  "art": "kitten",
+  "title": "DIY *Cardboard* Cat House",
+  "subtitle": "A cosy indoor den from one delivery box.",
+  "tips": [
+   [
+    "Pick a sturdy box",
+    "Big enough for your cat to turn around in."
+   ],
+   [
+    "Strip it clean",
+    "Remove all tape, labels and staples."
+   ],
+   [
+    "Cut the front door",
+    "About 7 inches wide, with smooth edges."
+   ],
+   [
+    "Add a second exit",
+    "Cats feel safer with two ways out."
+   ],
+   [
+    "Cut a small window",
+    "A peep hole for watching the room."
+   ],
+   [
+    "Glue the flaps shut",
+    "Use non-toxic glue and let it dry fully."
+   ],
+   [
+    "Make the bed",
+    "A fleece blanket that smells of home."
+   ],
+   [
+    "Scratch pad on top",
+    "Lay corrugated card flat on the roof."
+   ]
+  ],
+  "note": "For indoor use. Replace the box when it gets soggy or chewed.",
+  "file": "pc-w3-03-diy-cardboard-cat-house"
+ },
+ {
+  "layout": "names",
+  "category": "names",
+  "art": "puppy",
+  "title": "*Unique* Dog Names",
+  "subtitle": "36 ideas you won’t hear at every park.",
+  "groups": [
+   {
+    "name": "From nature",
+    "items": [
+     "Bracken",
+     "Thistle",
+     "Flint",
+     "Sorrel",
+     "Cedar",
+     "Briar",
+     "Tundra",
+     "Lark",
+     "Cove",
+     "Heath",
+     "Yarrow",
+     "Basalt"
+    ]
+   },
+   {
+    "name": "Myths & stars",
+    "items": [
+     "Orion",
+     "Saga",
+     "Juno",
+     "Vega",
+     "Osiris",
+     "Calypso",
+     "Odin",
+     "Lyra",
+     "Ajax",
+     "Selene",
+     "Draco",
+     "Altair"
+    ]
+   },
+   {
+    "name": "Far-off places",
+    "items": [
+     "Kyoto",
+     "Oslo",
+     "Cairo",
+     "Sienna",
+     "Lima",
+     "Zurich",
+     "Havana",
+     "Bergen",
+     "Malta",
+     "Quito",
+     "Nairobi",
+     "Dakar"
+    ]
+   }
+  ],
+  "note": "Tip: one or two syllables are easiest for a dog to learn.",
+  "file": "pc-w3-04-unique-dog-names"
+ },
+ {
+  "layout": "tips",
+  "category": "training",
+  "art": "puppy",
+  "title": "*Potty Training* Made Simple",
+  "subtitle": "8 rules for fewer puddles and faster wins.",
+  "tips": [
+   [
+    "After sleep, food and play",
+    "Straight outside every single time."
+   ],
+   [
+    "Every 1–2 hours by day",
+    "Young puppies can’t hold it for long."
+   ],
+   [
+    "Same spot, same door",
+    "The smell reminds them what to do."
+   ],
+   [
+    "Stand still and wait",
+    "Be boring for 5 minutes; no games yet."
+   ],
+   [
+    "Reward within 3 seconds",
+    "Treat outside, right after they finish."
+   ],
+   [
+    "Know the signs",
+    "Sniffing, circling or going quiet? Go now."
+   ],
+   [
+    "Clean with enzyme spray",
+    "Ordinary cleaners leave a smell behind."
+   ],
+   [
+    "Never punish accidents",
+    "It only teaches puppies to hide it."
+   ]
+  ],
+  "note": "Sudden accidents or straining? Ask your vet.",
+  "file": "pc-w3-05-potty-training-puppy"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "*Carrot Apple* Dog Cookies",
+  "subtitle": "4 ingredients, about 35 crunchy cookies.",
+  "chips": [
+   [
+    "Prep",
+    "15 min"
+   ],
+   [
+    "Bake",
+    "25 min"
+   ],
+   [
+    "Makes",
+    "about 35"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "1",
+    "cup finely grated carrot"
+   ],
+   [
+    "½",
+    "cup unsweetened applesauce"
+   ],
+   [
+    "2½",
+    "cups oat flour, plus extra to roll"
+   ],
+   [
+    "1",
+    "egg"
+   ]
+  ],
+  "steps": [
+   "Heat oven to *350°F (175°C)*; line a tray",
+   "Mix the carrot, applesauce and egg",
+   "Stir in the oat flour to a firm dough",
+   "Roll *¼ inch* thick and cut small shapes",
+   "Bake *25 min*; dry in the cooling oven",
+   "Cool; fridge 1 week, freezer *3 months*"
+  ],
+  "note": "Check the applesauce label: no added sugar and no xylitol.",
+  "file": "pc-w3-06-carrot-apple-dog-cookies"
+ },
+ {
+  "layout": "tips",
+  "category": "dogcare",
+  "art": "puppy",
+  "title": "Calm *Dog Bath* in 8 Steps",
+  "subtitle": "Less splash, less stress, one clean dog.",
+  "tips": [
+   [
+    "Brush first",
+    "Wet knots turn into tight mats."
+   ],
+   [
+    "Set everything out",
+    "Towels, shampoo and treats within reach."
+   ],
+   [
+    "Non-slip mat",
+    "Slipping is what scares most dogs."
+   ],
+   [
+    "Lukewarm water",
+    "Test it on your wrist, like a baby’s bath."
+   ],
+   [
+    "Wet from the neck back",
+    "Leave the head until last."
+   ],
+   [
+    "Dog shampoo only",
+    "Human shampoo can dry out their skin."
+   ],
+   [
+    "Face with a damp cloth",
+    "Keep water out of the eyes and ears."
+   ],
+   [
+    "Rinse twice, dry well",
+    "Pat with towels and keep them warm."
+   ]
+  ],
+  "note": "Sore, red or very itchy skin? Skip the bath and ask your vet.",
+  "file": "pc-w3-07-dog-bath-steps"
+ },
+ {
+  "layout": "schedule",
+  "category": "kitten",
+  "art": "kitten",
+  "title": "*Kitten’s* First Week at Home",
+  "subtitle": "A gentle plan, one small step at a time.",
+  "rows": [
+   {
+    "age": "1",
+    "unit": "day",
+    "points": [
+     "*One quiet room*, carrier left open",
+     "Show the litter tray and water",
+     "Let them hide; sit nearby"
+    ]
+   },
+   {
+    "age": "2–3",
+    "unit": "days",
+    "points": [
+     "Same food as *before*",
+     "Short play with a wand toy",
+     "Stroke only if they come to you"
+    ]
+   },
+   {
+    "age": "4–5",
+    "unit": "days",
+    "points": [
+     "Book or visit the *vet*",
+     "Meet the family one by one",
+     "Touch paws and ears gently"
+    ]
+   },
+   {
+    "age": "6–7",
+    "unit": "days",
+    "points": [
+     "Explore *one new room* a day",
+     "Other pets: swap scents first"
+    ]
+   },
+   {
+    "age": "Always",
+    "unit": "every day",
+    "points": [
+     "Play, eat, then *sleep*",
+     "Scoop the tray daily"
+    ]
+   }
+  ],
+  "note": "Skipping meals, or very sleepy and floppy? Call your vet.",
+  "file": "pc-w3-08-kitten-first-week"
+ },
+ {
+  "layout": "schedule",
+  "category": "puppy",
+  "art": "puppy",
+  "title": "Puppy’s *First Night* Home",
+  "subtitle": "A calm plan from evening to morning.",
+  "rows": [
+   {
+    "age": "6 PM",
+    "unit": "dinner",
+    "points": [
+     "Same food as the *breeder or rescue*",
+     "Quiet house, no visitors"
+    ]
+   },
+   {
+    "age": "8 PM",
+    "unit": "wind down",
+    "points": [
+     "Gentle play, then a chew",
+     "Lights low, TV quiet"
+    ]
+   },
+   {
+    "age": "10 PM",
+    "unit": "bedtime",
+    "points": [
+     "Last *potty trip*, then bed",
+     "Crate or pen *next to your bed*",
+     "Blanket with a familiar smell"
+    ]
+   },
+   {
+    "age": "Night",
+    "unit": "1–2 trips",
+    "points": [
+     "Crying? Try a quick potty break",
+     "No play, no bright lights",
+     "A calm hand nearby helps"
+    ]
+   },
+   {
+    "age": "6 AM",
+    "unit": "morning",
+    "points": [
+     "*Outside first*, then praise",
+     "Breakfast and a short cuddle"
+    ]
+   }
+  ],
+  "note": "A few tears are normal: your puppy has just left their family.",
+  "file": "pc-w3-09-new-puppy-first-night"
+ },
+ {
+  "layout": "tips",
+  "category": "diy",
+  "art": "bowl",
+  "title": "Dog Toys From *Recycling*",
+  "subtitle": "8 free puzzle games for clever noses.",
+  "tips": [
+   [
+    "Muffin tin puzzle",
+    "Kibble in the cups, tennis balls on top."
+   ],
+   [
+    "Egg box hunt",
+    "Hide treats inside and close the lid."
+   ],
+   [
+    "Rolled towel",
+    "Sprinkle kibble, roll it up, let them unroll."
+   ],
+   [
+    "Box of paper",
+    "Drop treats into scrunched plain paper."
+   ],
+   [
+    "Cereal box parcel",
+    "Fold in a treat; let them rip it open."
+   ],
+   [
+    "Tube in a box",
+    "Stand card tubes upright, kibble inside."
+   ],
+   [
+    "Three-cup game",
+    "Hide a treat under one; which cup is it?"
+   ],
+   [
+    "Box in a box",
+    "Nest three boxes with a prize in the last."
+   ]
+  ],
+  "note": "Remove tape and staples. Stay close, and stop if your dog eats the card.",
+  "file": "pc-w3-10-recycling-dog-toys"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "bowl",
+  "title": "Apple Carrot *Pupsicles*",
+  "subtitle": "2 ingredients plus water, dairy-free.",
+  "chips": [
+   [
+    "Prep",
+    "10 min"
+   ],
+   [
+    "Freeze",
+    "4 hours"
+   ],
+   [
+    "Makes",
+    "about 14"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "1",
+    "apple, cored, every seed removed"
+   ],
+   [
+    "1",
+    "medium carrot, peeled"
+   ],
+   [
+    "1",
+    "cup cold water"
+   ]
+  ],
+  "steps": [
+   "Chop the apple and carrot small",
+   "Blend with the water until *very smooth*",
+   "Pour into an *ice cube tray*",
+   "Freeze for *4 hours* until solid",
+   "Pop out and store in a freezer bag",
+   "Serve *1–2 cubes*; keeps 2 months"
+  ],
+  "note": "Small dogs and puppies: crush the cube first so it can’t be gulped.",
+  "file": "pc-w3-11-apple-carrot-pupsicles"
+ },
+ {
+  "layout": "tips",
+  "category": "training",
+  "art": "puppy",
+  "title": "Calm the *Barking*",
+  "subtitle": "Find the reason first, then change the habit.",
+  "tips": [
+   [
+    "Find the trigger",
+    "Note when, where and at what they bark."
+   ],
+   [
+    "Block the view",
+    "Window film or a closed curtain helps."
+   ],
+   [
+    "Reward the quiet",
+    "Treat after 2 silent seconds, then 5, then 10."
+   ],
+   [
+    "Teach “enough”",
+    "Say it once, calmly, and reward the pause."
+   ],
+   [
+    "Practise the doorbell",
+    "Ring, treat on their mat, repeat."
+   ],
+   [
+    "Burn off energy",
+    "A sniffy walk before the busy time of day."
+   ],
+   [
+    "Don’t shout",
+    "To your dog, it sounds like joining in."
+   ],
+   [
+    "Ignore demand barks",
+    "Wait for quiet, then give attention."
+   ]
+  ],
+  "note": "New or non-stop barking can mean pain or worry: ask your vet.",
+  "file": "pc-w3-12-stop-dog-barking"
+ },
+ {
+  "layout": "schedule",
+  "category": "puppy",
+  "art": "puppy",
+  "title": "*Puppy Schedule* by the Hour",
+  "subtitle": "For 8–16 weeks: potty, eat, play, nap, repeat.",
+  "rows": [
+   {
+    "age": "7 AM",
+    "unit": "wake up",
+    "points": [
+     "*Potty*, breakfast, potty again",
+     "Short play, then a nap"
+    ]
+   },
+   {
+    "age": "10 AM",
+    "unit": "mid-morning",
+    "points": [
+     "Potty and *5 min* of training",
+     "Chew toy, then a nap"
+    ]
+   },
+   {
+    "age": "12 PM",
+    "unit": "lunch",
+    "points": [
+     "Potty, *lunch*, potty again",
+     "Cuddles and a long nap"
+    ]
+   },
+   {
+    "age": "3 PM",
+    "unit": "afternoon",
+    "points": [
+     "Potty, then explore the garden",
+     "A new sound or surface, then nap"
+    ]
+   },
+   {
+    "age": "6 PM",
+    "unit": "dinner",
+    "points": [
+     "Potty, *dinner*, potty again",
+     "Family play time"
+    ]
+   },
+   {
+    "age": "10 PM",
+    "unit": "bedtime",
+    "points": [
+     "Calm chew from 9 PM",
+     "Last *potty trip*, then bed"
+    ]
+   }
+  ],
+  "note": "Puppies sleep 18–20 hours a day. Cranky and nippy? Try a nap.",
+  "file": "pc-w3-13-puppy-daily-schedule"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "*Chicken* Training Bites",
+  "subtitle": "Tiny, soft and smelly: over 100 from one tray.",
+  "chips": [
+   [
+    "Prep",
+    "10 min"
+   ],
+   [
+    "Bake",
+    "15–18 min"
+   ],
+   [
+    "Makes",
+    "100+"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "1",
+    "cup plain cooked chicken, no bones"
+   ],
+   [
+    "½",
+    "cup oat flour"
+   ],
+   [
+    "1",
+    "egg"
+   ]
+  ],
+  "steps": [
+   "Heat oven to *350°F (175°C)*; line a tray",
+   "Blend the chicken and egg to a paste",
+   "Mix in the oat flour",
+   "Spread *¼ inch* thick on the tray",
+   "Bake *15–18 min*; cool, cut *pea-size*",
+   "Fridge 3 days, freezer *2 months*"
+  ],
+  "note": "Use plain chicken: no skin, salt, onion or garlic.",
+  "file": "pc-w3-14-chicken-training-treats"
+ },
+ {
+  "layout": "safelist",
+  "category": "kitten",
+  "art": "kitten",
+  "title": "*Cat Essentials*: Buy or Skip",
+  "subtitle": "Spend on what your cat will really use.",
+  "safeTitle": "Worth buying",
+  "safe": [
+   {
+    "name": "Large litter tray",
+    "tip": "1.5 times your cat’s length"
+   },
+   {
+    "name": "Tall scratching post",
+    "tip": "sturdy, 30 inches or more"
+   },
+   {
+    "name": "Hard carrier",
+    "tip": "one that opens at the top"
+   },
+   {
+    "name": "Wide, shallow bowls",
+    "tip": "water away from the food"
+   },
+   {
+    "name": "Wand toy",
+    "tip": "put away after play"
+   }
+  ],
+  "neverTitle": "Skip these",
+  "never": [
+   {
+    "name": "Scented litter",
+    "tip": "many cats avoid it"
+   },
+   {
+    "name": "Non-breakaway collar",
+    "tip": "it can get caught"
+   },
+   {
+    "name": "String and ribbon",
+    "tip": "dangerous if swallowed"
+   },
+   {
+    "name": "Tiny covered trays",
+    "tip": "cramped and smelly"
+   },
+   {
+    "name": "Dog flea products",
+    "tip": "can be deadly to cats"
+   }
+  ],
+  "carefulTitle": "Nice to have later",
+  "careful": [
+   {
+    "name": "Water fountain",
+    "tip": "for fussy drinkers"
+   },
+   {
+    "name": "Window perch",
+    "tip": "bird TV"
+   },
+   {
+    "name": "Puzzle feeder",
+    "tip": "for fast eaters"
+   }
+  ],
+  "note": "Your vet can advise on flea care that is safe for cats.",
+  "file": "pc-w3-15-cat-essentials-buy-skip"
+ },
+ {
+  "layout": "names",
+  "category": "names",
+  "art": "kitten",
+  "title": "*Black Cat Names*: 36 Ideas",
+  "subtitle": "Dark, magical and sweet, for boys and girls.",
+  "groups": [
+   {
+    "name": "Dark & moody",
+    "items": [
+     "Onyx",
+     "Shadow",
+     "Nyx",
+     "Raven",
+     "Midnight",
+     "Ebony",
+     "Jet",
+     "Inky",
+     "Eclipse",
+     "Sable",
+     "Obsidian",
+     "Dusk"
+    ]
+   },
+   {
+    "name": "Magical",
+    "items": [
+     "Merlin",
+     "Sabrina",
+     "Salem",
+     "Morgana",
+     "Hex",
+     "Mystic",
+     "Phantom",
+     "Circe",
+     "Wizard",
+     "Rune",
+     "Spell",
+     "Hecate"
+    ]
+   },
+   {
+    "name": "Sweet & funny",
+    "items": [
+     "Espresso",
+     "Liquorice",
+     "Panther",
+     "Blackjack",
+     "Blackberry",
+     "Poppy Seed",
+     "Sooty",
+     "Caviar",
+     "Domino",
+     "Kohl",
+     "Nori",
+     "Treacle"
+    ]
+   }
+  ],
+  "note": "Fun fact: a black cat with a red-brown glow? Sun can tint dark fur.",
+  "file": "pc-w3-16-black-cat-names"
+ },
+ {
+  "layout": "tips",
+  "category": "puppy",
+  "art": "puppy",
+  "title": "*First 7 Days* With a Puppy",
+  "subtitle": "One small goal a day is plenty.",
+  "marks": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "tips": [
+   [
+    "Day 1: settle in",
+    "Show the bed, water and potty spot. No visitors."
+   ],
+   [
+    "Day 2: start the routine",
+    "Same times for meals, naps and potty trips."
+   ],
+   [
+    "Day 3: the name game",
+    "Say their name, treat when they look at you."
+   ],
+   [
+    "Day 4: vet check",
+    "Book it early and bring all the paperwork."
+   ],
+   [
+    "Day 5: gentle handling",
+    "Touch paws, ears and collar, with a treat."
+   ],
+   [
+    "Day 6: alone for 2 minutes",
+    "Leave with a chew, come back calmly."
+   ],
+   [
+    "Day 7: carry and look",
+    "See traffic and people from your arms."
+   ]
+  ],
+  "note": "Ask your vet when it’s safe to walk on the ground outside.",
+  "file": "pc-w3-17-puppy-first-7-days"
+ },
+ {
+  "layout": "tips",
+  "category": "diy",
+  "art": "yarn",
+  "title": "Gift Box *Cat Toys*",
+  "subtitle": "8 free ideas for leftover boxes and paper.",
+  "tips": [
+   [
+    "Box tunnel",
+    "Open both ends and line up three boxes."
+   ],
+   [
+    "Peekaboo box",
+    "Cut paw holes in the lid; drop a ball inside."
+   ],
+   [
+    "Paper ball pit",
+    "Fill a low box with scrunched plain paper."
+   ],
+   [
+    "Box castle",
+    "Stack two sturdy boxes with cut-out doors."
+   ],
+   [
+    "Treat tube",
+    "Fold the tube ends, cut holes, add kibble."
+   ],
+   [
+    "Paper bag den",
+    "Handles cut off, laid on its side."
+   ],
+   [
+    "Card scratcher",
+    "Pack strips on edge, tight in a shallow box."
+   ],
+   [
+    "Ping-pong tray",
+    "One ball in a shallow box to bat about."
+   ]
+  ],
+  "note": "Remove tape, ribbon, staples and handles. Skip foil and glitter paper.",
+  "file": "pc-w3-18-gift-box-cat-toys"
+ },
+ {
+  "layout": "checklist",
+  "category": "dogcare",
+  "art": "puppy",
+  "title": "*Dog Walking* Checklist",
+  "subtitle": "Pack it once and keep it by the door.",
+  "groups": [
+   {
+    "name": "In the bag",
+    "items": [
+     "Poo bags, plus spares",
+     "Water and a folding bowl",
+     "Small, soft treats",
+     "A small towel"
+    ]
+   },
+   {
+    "name": "Before you go",
+    "items": [
+     "Collar fits two fingers",
+     "ID tag and phone number",
+     "Light or reflective vest",
+     "Phone fully charged"
+    ]
+   },
+   {
+    "name": "On the walk",
+    "items": [
+     "Ask before saying hello",
+     "Time to sniff",
+     "Shorter lead near roads",
+     "No eating things found"
+    ]
+   },
+   {
+    "name": "Back home",
+    "items": [
+     "Wipe and dry the paws",
+     "Check for ticks and burrs",
+     "Fresh water",
+     "Refill the bag"
+    ]
+   }
+  ],
+  "file": "pc-w3-19-dog-walking-checklist"
+ },
+ {
+  "layout": "tips",
+  "category": "training",
+  "art": "puppy",
+  "title": "8 Easy *Dog Tricks*",
+  "subtitle": "Sorted from easiest to cleverest.",
+  "tips": [
+   [
+    "Touch",
+    "Hold out your palm; reward a nose bump."
+   ],
+   [
+    "Paw",
+    "Treat in a closed fist; reward the paw tap."
+   ],
+   [
+    "Spin",
+    "Lead a treat in a slow circle by their nose."
+   ],
+   [
+    "High five",
+    "Same as paw, with your hand held upright."
+   ],
+   [
+    "Take a bow",
+    "Treat low to the chest, bottom stays up."
+   ],
+   [
+    "Leg weave",
+    "Step forward and lure them through."
+   ],
+   [
+    "Roll over",
+    "From a down, treat from nose to shoulder."
+   ],
+   [
+    "Tidy up",
+    "Reward each toy dropped into a basket."
+   ]
+  ],
+  "note": "Sore hips, long back or an older dog? Skip roll over and bow.",
+  "file": "pc-w3-20-easy-dog-tricks"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "3-Ingredient *Dog Cake*",
+  "stepsTitle": "How to make it",
+  "subtitle": "A mini banana cake for gotcha day.",
+  "chips": [
+   [
+    "Prep",
+    "5 min"
+   ],
+   [
+    "Bake",
+    "20–25 min"
+   ],
+   [
+    "Makes",
+    "1 mini cake"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "1",
+    "ripe banana, mashed"
+   ],
+   [
+    "1",
+    "egg"
+   ],
+   [
+    "½",
+    "cup oat flour"
+   ]
+  ],
+  "steps": [
+   "Heat oven to *350°F (175°C)*",
+   "Mash the banana and beat in the egg",
+   "Stir in the oat flour until smooth",
+   "Pour into a greased *4-inch ramekin*",
+   "Bake *20–25 min*; cool fully, turn out",
+   "Optional: top with *plain yogurt*"
+  ],
+  "note": "Share it over 2–3 days: a small slice is plenty for most dogs.",
+  "file": "pc-w3-21-3-ingredient-dog-cake"
+ },
+ {
+  "layout": "schedule",
+  "category": "safety",
+  "art": "bowl",
+  "title": "*Fireworks* and Pets Plan",
+  "subtitle": "Get ready now for a calmer New Year’s Eve.",
+  "rows": [
+   {
+    "age": "Now",
+    "unit": "this week",
+    "points": [
+     "Check *ID tags* and microchip details",
+     "Very scared pet? *Ask your vet* now",
+     "Set up a cosy den"
+    ]
+   },
+   {
+    "age": "3 PM",
+    "unit": "before dark",
+    "points": [
+     "Long *walk in daylight*, on a lead",
+     "Cats indoors, cat flap locked"
+    ]
+   },
+   {
+    "age": "6 PM",
+    "unit": "evening",
+    "points": [
+     "Dinner and potty before the noise",
+     "Curtains closed, *TV or music on*"
+    ]
+   },
+   {
+    "age": "12 AM",
+    "unit": "midnight",
+    "points": [
+     "Stay with them, calm and relaxed",
+     "Let them *hide*; comfort is fine",
+     "Doors and windows shut"
+    ]
+   },
+   {
+    "age": "Jan 1",
+    "unit": "next day",
+    "points": [
+     "Check the garden for *debris*",
+     "Lead on: some bangs come late"
+    ]
+   }
+  ],
+  "note": "Pet gone missing? Call local vets, shelters and the microchip company.",
+  "file": "pc-w3-22-fireworks-and-pets"
+ },
+ {
+  "layout": "checklist",
+  "category": "kitten",
+  "art": "kitten",
+  "title": "*Hidden* Litter Box Ideas",
+  "subtitle": "Out of sight, but easy for your cat to use.",
+  "groups": [
+   {
+    "name": "Where to hide it",
+    "items": [
+     "Cabinet with a side door",
+     "Storage bench, hole in the end",
+     "Big tub with a cut-out door",
+     "Curtain under a table"
+    ]
+   },
+   {
+    "name": "Make it big enough",
+    "items": [
+     "Tray 1.5 times cat length",
+     "Room to stand and turn",
+     "Low step for kittens"
+    ]
+   },
+   {
+    "name": "Choose the spot",
+    "items": [
+     "Quiet, but not a dead end",
+     "Away from food and water",
+     "Never by a noisy washer",
+     "Open air holes at the back"
+    ]
+   },
+   {
+    "name": "Keep cats happy",
+    "items": [
+     "Scoop every day",
+     "One tray per cat, plus one",
+     "Easy to open and wash",
+     "Unscented litter"
+    ]
+   }
+  ],
+  "file": "pc-w3-23-hidden-litter-box-ideas"
+ },
+ {
+  "layout": "names",
+  "category": "names",
+  "art": "kitten",
+  "title": "*Boy Cat Names*: 36 Ideas",
+  "subtitle": "Handsome, funny and cosy names for him.",
+  "groups": [
+   {
+    "name": "Handsome",
+    "items": [
+     "Jasper",
+     "Atticus",
+     "Hugo",
+     "Arthur",
+     "Rupert",
+     "Silas",
+     "Louis",
+     "Ambrose",
+     "Monty",
+     "Casper",
+     "Cosmo",
+     "Percy"
+    ]
+   },
+   {
+    "name": "Funny",
+    "items": [
+     "Sir Pounce",
+     "Wonton",
+     "Chonk",
+     "Sprocket",
+     "Professor",
+     "Goose",
+     "Captain",
+     "Bandit",
+     "Whiskers",
+     "Boots",
+     "Sherlock",
+     "Moustache"
+    ]
+   },
+   {
+    "name": "Warm & cosy",
+    "items": [
+     "Flapjack",
+     "Fudge",
+     "Cardigan",
+     "Hobbes",
+     "Barley",
+     "Rusty",
+     "Chai",
+     "Acorn",
+     "Tweed",
+     "Thimble",
+     "Crumble",
+     "Bramble"
+    ]
+   }
+  ],
+  "note": "Tip: use the name at every meal and your cat will soon know it.",
+  "file": "pc-w3-24-boy-cat-names"
+ },
+ {
+  "layout": "schedule",
+  "category": "training",
+  "art": "puppy",
+  "title": "*Puppy Training* by Age",
+  "subtitle": "What to teach, from 8 weeks to 6 months.",
+  "rows": [
+   {
+    "age": "8–10",
+    "unit": "weeks",
+    "points": [
+     "Their *name* and potty spot",
+     "Happy in the crate",
+     "Being touched all over"
+    ]
+   },
+   {
+    "age": "10–12",
+    "unit": "weeks",
+    "points": [
+     "*Sit* and come, indoors",
+     "Swap a toy for a treat",
+     "Collar and lead in the house"
+    ]
+   },
+   {
+    "age": "3–4",
+    "unit": "months",
+    "points": [
+     "*Down*, wait and leave it",
+     "Short walks on a loose lead",
+     "New people, places and sounds"
+    ]
+   },
+   {
+    "age": "4–6",
+    "unit": "months",
+    "points": [
+     "*Recall* on a long line",
+     "Four paws on the floor for hellos",
+     "Stay for 10, then 30 seconds"
+    ]
+   },
+   {
+    "age": "6+",
+    "unit": "months",
+    "points": [
+     "*Teenage phase*: go back to basics",
+     "Practise in busier places"
+    ]
+   }
+  ],
+  "note": "Keep it short: 5 minutes, 2–3 times a day, always with rewards.",
+  "file": "pc-w3-25-puppy-training-by-age"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "Pumpkin *Dog Gummies*",
+  "subtitle": "No oven: 2 ingredients plus water.",
+  "chips": [
+   [
+    "Prep",
+    "10 min"
+   ],
+   [
+    "Chill",
+    "3 hours"
+   ],
+   [
+    "Makes",
+    "about 40"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "1",
+    "cup pure pumpkin purée"
+   ],
+   [
+    "3",
+    "tbsp plain, unflavoured gelatine"
+   ],
+   [
+    "½",
+    "cup cold water"
+   ]
+  ],
+  "steps": [
+   "Sprinkle gelatine on the water; wait *5 min*",
+   "Warm gently until melted; *don’t boil*",
+   "Take off the heat, stir in the pumpkin",
+   "Pour into a small *silicone mould*",
+   "Chill for *3 hours* until firm",
+   "Pop out; keep in the fridge *5 days*"
+  ],
+  "note": "Never use flavoured jelly: it can contain sugar or xylitol.",
+  "file": "pc-w3-26-pumpkin-dog-gummies"
+ },
+ {
+  "layout": "tips",
+  "category": "diy",
+  "art": "kitten",
+  "title": "Build a DIY *Cat Tree*",
+  "subtitle": "8 rules for a safe, sturdy climb.",
+  "tips": [
+   [
+    "Go wide at the bottom",
+    "A heavy base, at least 24 x 24 inches."
+   ],
+   [
+    "Use solid wood",
+    "¾ inch plywood won’t bend or crack."
+   ],
+   [
+    "Posts they can grip",
+    "About 4 inches thick, wrapped in sisal."
+   ],
+   [
+    "Steps, not leaps",
+    "Platforms 12–16 inches apart."
+   ],
+   [
+    "Room to lie down",
+    "Perches of 12 x 16 inches or more."
+   ],
+   [
+    "Cover it softly",
+    "Fleece or carpet; tuck in every staple."
+   ],
+   [
+    "Strap it to the wall",
+    "Any tree over 4 feet needs an anchor."
+   ],
+   [
+    "Window seat",
+    "Cats use a tree with a view the most."
+   ]
+  ],
+  "note": "Push and shake every level before your cat tries it.",
+  "file": "pc-w3-27-diy-cat-tree"
+ },
+ {
+  "layout": "checklist",
+  "category": "safety",
+  "art": "bowl",
+  "title": "When to *Call the Vet* Now",
+  "subtitle": "See one of these in a dog or cat? Don’t wait.",
+  "groups": [
+   {
+    "name": "Breathing & gums",
+    "items": [
+     "Struggling to breathe",
+     "Choking or blue tongue",
+     "Pale or white gums",
+     "Cat panting at rest"
+    ]
+   },
+   {
+    "name": "Tummy & toilet",
+    "items": [
+     "Swollen, hard belly",
+     "Retching, nothing comes up",
+     "Straining, no pee",
+     "Blood in vomit or poo"
+    ]
+   },
+   {
+    "name": "Body & brain",
+    "items": [
+     "Collapse or can’t stand",
+     "A seizure",
+     "Sudden wobbling",
+     "Eye injury"
+    ]
+   },
+   {
+    "name": "Accident or poison",
+    "items": [
+     "Hit by a car or a big fall",
+     "Bleeding that won’t stop",
+     "Ate something toxic",
+     "ASPCA poison line: (888) 426-4435"
+    ]
+   }
+  ],
+  "file": "pc-w3-28-when-to-call-the-vet"
+ }
+]

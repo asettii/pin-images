@@ -122,6 +122,8 @@ h1 .wide{display:block;max-width:none}
 .steps li::before{width:46px;height:46px;font-size:26px;top:10px}
 .chip{font-size:29px;padding:12px 26px}
 .ng li{font-size:34px}
+.pts li{font-size:32px;padding:5px 0 5px 28px}
+.pts li::before{top:19px}
 `;
 
 const head = p => { const c = CAT[p.category];
@@ -141,7 +143,7 @@ const layouts = {
    return `<div class="body" style="--acc:${c.accent}">${p.rows.map(r=>`<div class="row"><div class="age" style="background:${c.fill};color:${c.text}">${esc(r.age)}<small>${esc(r.unit||'')}</small></div><div class="panel"><ul class="pts">${r.points.map(x=>`<li>${esc(x).replace(/\*(.+?)\*/g,'<b>$1</b>')}</li>`).join('')}</ul></div></div>`).join('')}${p.note?`<p class="note">${esc(p.note)}</p>`:''}</div>`; },
  recipe: p => `<div class="body"><div class="chips">${p.chips.map(c=>`<span class="chip">${esc(c[0])} <b>${esc(c[1])}</b></span>`).join('')}</div>
 <div class="panel"><h3 style="color:${C.brown}">${esc(p.ingTitle||'You need')}</h3><ul class="ing">${p.ingredients.map(i=>`<li><i>${esc(i[0])}</i><span>${esc(i[1])}</span></li>`).join('')}</ul></div>
-<div class="panel" style="flex:1;display:flex;flex-direction:column"><h3 style="color:${C.brown}">How to make them</h3><ol class="steps">${p.steps.map(x=>`<li>${esc(x).replace(/\*(.+?)\*/g,'<b>$1</b>')}</li>`).join('')}</ol></div>${p.note?`<p class="note">${phone(p.note)}</p>`:''}</div>`,
+<div class="panel" style="flex:1;display:flex;flex-direction:column"><h3 style="color:${C.brown}">${esc(p.stepsTitle||'How to make them')}</h3><ol class="steps">${p.steps.map(x=>`<li>${esc(x).replace(/\*(.+?)\*/g,'<b>$1</b>')}</li>`).join('')}</ol></div>${p.note?`<p class="note">${phone(p.note)}</p>`:''}</div>`,
  safelist: p => { const li = (k,i) => `<li>${ICON[k]}<span>${esc(i.name)}${i.tip?`<small>${esc(i.tip)}</small>`:''}</span></li>`;
    return `<div class="body"><div class="two"><div class="panel"><h3 style="color:${C.sageDeep}">${esc(p.safeTitle)}</h3><ul class="it">${p.safe.map(i=>li('yes',i)).join('')}</ul></div><div class="panel"><h3 style="color:${C.terraDeep}">${esc(p.neverTitle)}</h3><ul class="it">${p.never.map(i=>li('no',i)).join('')}</ul></div></div>
 <div class="panel wide-panel"><h3 style="color:${C.brown}">${esc(p.carefulTitle)}</h3><ul class="it">${p.careful.map(i=>li('careful',i)).join('')}</ul></div>${p.note?`<p class="note">${phone(p.note)}</p>`:''}</div>`; } };
