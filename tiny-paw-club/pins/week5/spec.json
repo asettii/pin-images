@@ -1,0 +1,1460 @@
+[
+ {
+  "layout": "schedule",
+  "category": "puppy",
+  "art": "puppy",
+  "title": "*Puppy Shot* Schedule",
+  "subtitle": "A typical timeline to talk through with your vet.",
+  "rows": [
+   {
+    "age": "6–8",
+    "unit": "weeks",
+    "points": [
+     "*First vet visit* and first core jab",
+     "Core: distemper, parvo, hepatitis",
+     "Ask about worming and fleas"
+    ]
+   },
+   {
+    "age": "10–12",
+    "unit": "weeks",
+    "points": [
+     "*Second* core jab",
+     "Your vet may add leptospirosis"
+    ]
+   },
+   {
+    "age": "14–16",
+    "unit": "weeks",
+    "points": [
+     "*Last* puppy core jab",
+     "*Rabies*, as your local law requires",
+     "Ask when walks outside are safe"
+    ]
+   },
+   {
+    "age": "12–16",
+    "unit": "months",
+    "points": [
+     "*First boosters*",
+     "A full health check and weigh-in"
+    ]
+   },
+   {
+    "age": "Adult",
+    "unit": "every year",
+    "points": [
+     "*Yearly* check-up",
+     "Boosters every 1–3 years, as your vet advises",
+     "Kennel cough if boarding or daycare"
+    ]
+   }
+  ],
+  "note": "Schedules vary by country, lifestyle and puppy: always follow your vet.",
+  "file": "pc-w5-01-puppy-shot-schedule"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "bowl",
+  "title": "*Frozen Puppy* Kong",
+  "stepsTitle": "How to fill it",
+  "subtitle": "Uses their own kibble: 3 ingredients, 10 minutes.",
+  "chips": [
+   [
+    "Prep",
+    "10 min"
+   ],
+   [
+    "Freeze",
+    "4 hours"
+   ],
+   [
+    "Fills",
+    "2 Kongs"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "½",
+    "cup puppy kibble, from today’s meals"
+   ],
+   [
+    "3",
+    "tbsp plain pumpkin purée"
+   ],
+   [
+    "2",
+    "tbsp plain yogurt, or warm water"
+   ]
+  ],
+  "steps": [
+   "Soak the kibble in warm water *10 min*",
+   "Mash half of it with the pumpkin",
+   "Dab pumpkin over the *small hole* first",
+   "Fill with kibble and pumpkin, in layers",
+   "Seal the top with yogurt; *freeze 4 hours*",
+   "Count the kibble in their *daily food*"
+  ],
+  "note": "Plain pumpkin only, not pie filling. Stay close the first few times.",
+  "file": "pc-w5-02-frozen-puppy-kong"
+ },
+ {
+  "layout": "tips",
+  "category": "diy",
+  "art": "puppy",
+  "title": "8 *Indoor Games* for Dogs",
+  "subtitle": "Too cold to go far? Burn energy in the house.",
+  "tips": [
+   [
+    "Hide and seek",
+    "One person holds the dog; the other hides and calls."
+   ],
+   [
+    "Hallway fetch",
+    "A soft toy, a long hallway and a non-slip rug."
+   ],
+   [
+    "Treat stairs",
+    "Toss a treat up, then down. Healthy adult dogs only."
+   ],
+   [
+    "Tug with rules",
+    "Start on “take it”, stop on “drop”."
+   ],
+   [
+    "Cup game",
+    "A treat under one of 3 cups: which one?"
+   ],
+   [
+    "Living room course",
+    "Cushions to step over, a chair to crawl under."
+   ],
+   [
+    "Bubble chase",
+    "Pet-safe bubbles to pop and chase."
+   ],
+   [
+    "Name the toys",
+    "Teach “get Bunny” and “get Ball”, one at a time."
+   ]
+  ],
+  "note": "Keep games short and stop while your dog still wants more.",
+  "file": "pc-w5-03-indoor-games-for-dogs"
+ },
+ {
+  "layout": "names",
+  "category": "names",
+  "art": "puppy",
+  "title": "*Male Dog* Names",
+  "subtitle": "36 strong, short and snuggly ideas.",
+  "groups": [
+   {
+    "name": "Strong & brave",
+    "items": [
+     "Atlas",
+     "Bruno",
+     "Duke",
+     "Rocco",
+     "Titan",
+     "Hank",
+     "Axel",
+     "Diesel",
+     "Moose",
+     "Gunner",
+     "Tank",
+     "Brutus"
+    ]
+   },
+   {
+    "name": "Short & snappy",
+    "items": [
+     "Finn",
+     "Jax",
+     "Ted",
+     "Rex",
+     "Ozzy",
+     "Gus",
+     "Kip",
+     "Ned",
+     "Alf",
+     "Zed",
+     "Bo",
+     "Ike"
+    ]
+   },
+   {
+    "name": "Soft & snuggly",
+    "items": [
+     "Teddy",
+     "Milo",
+     "Ollie",
+     "Benji",
+     "Buddy",
+     "Charlie",
+     "Winston",
+     "Archie",
+     "Toby",
+     "Barney",
+     "Rupert",
+     "Murphy"
+    ]
+   }
+  ],
+  "file": "pc-w5-04-male-dog-names"
+ },
+ {
+  "layout": "tips",
+  "category": "training",
+  "art": "puppy",
+  "title": "Teach Your Dog *Leave It*",
+  "subtitle": "The cue that stops them grabbing what they shouldn’t.",
+  "tips": [
+   [
+    "Closed fist",
+    "Treat in your fist. Wait until they back off."
+   ],
+   [
+    "Mark and reward",
+    "Say “yes!” and treat from your other hand."
+   ],
+   [
+    "Add the cue",
+    "Say “leave it” just before you show the fist."
+   ],
+   [
+    "Open hand",
+    "Treat on a flat palm; close it if they lunge."
+   ],
+   [
+    "On the floor",
+    "Treat on the floor, your foot ready to cover it."
+   ],
+   [
+    "Look at me",
+    "Reward a look up at you, not at the treat."
+   ],
+   [
+    "On the lead",
+    "Walk past a treat on the floor; reward the pass."
+   ],
+   [
+    "Real life",
+    "Practise near dropped food, socks and toys."
+   ]
+  ],
+  "note": "Always reward with a treat better than the one they left.",
+  "file": "pc-w5-05-leave-it-command"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "*Gingerbread* Dog Biscuits",
+  "subtitle": "A cosy winter bake, made for dogs.",
+  "chips": [
+   [
+    "Prep",
+    "15 min"
+   ],
+   [
+    "Bake",
+    "20 min"
+   ],
+   [
+    "Makes",
+    "about 30"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "2",
+    "cups whole wheat flour"
+   ],
+   [
+    "½",
+    "tsp ground ginger"
+   ],
+   [
+    "⅓",
+    "cup unsweetened apple sauce"
+   ],
+   [
+    "1",
+    "egg, plus 2–3 tbsp water"
+   ]
+  ],
+  "steps": [
+   "Heat oven to *350°F (175°C)*; line a tray",
+   "Mix the flour and ginger in a bowl",
+   "Add apple sauce and egg; *knead a dough*",
+   "Roll *¼ inch* thick; cut little shapes",
+   "Bake *20 min*, until firm and dry",
+   "Cool fully; tin for *1 week*"
+  ],
+  "note": "No nutmeg, sugar, raisins or xylitol, unlike people gingerbread.",
+  "file": "pc-w5-06-gingerbread-dog-biscuits"
+ },
+ {
+  "layout": "checklist",
+  "category": "diy",
+  "art": "yarn",
+  "title": "*Cat Enrichment* Toys",
+  "subtitle": "16 DIY ideas. Tick the ones your cat loves.",
+  "groups": [
+   {
+    "name": "Chase",
+    "items": [
+     "Paper ball",
+     "Bottle cap on tiles",
+     "Ping-pong ball in the bath",
+     "Wand toy, with you only"
+    ]
+   },
+   {
+    "name": "Hunt",
+    "items": [
+     "Treats in an egg box",
+     "Kibble in a toilet roll",
+     "Muffin tin and balls",
+     "Paper bag, handles cut off"
+    ]
+   },
+   {
+    "name": "Hide & explore",
+    "items": [
+     "Box with holes cut in",
+     "Tunnel of paper bags",
+     "Blanket fort",
+     "Laundry basket den"
+    ]
+   },
+   {
+    "name": "Senses",
+    "items": [
+     "Pot of cat grass",
+     "Bird feeder by a window",
+     "Catnip sock",
+     "Old T-shirt that smells of you"
+    ]
+   }
+  ],
+  "file": "pc-w5-07-cat-enrichment-toys"
+ },
+ {
+  "layout": "safelist",
+  "category": "dogcare",
+  "art": "puppy",
+  "title": "Is My Dog *Overweight*?",
+  "subtitle": "A 1-minute hands-on check you can do at home.",
+  "safeTitle": "Healthy shape",
+  "safe": [
+   {
+    "name": "Ribs easy to feel",
+    "tip": "under a thin layer"
+   },
+   {
+    "name": "A waist from above",
+    "tip": "just behind the ribs"
+   },
+   {
+    "name": "Tummy tucks up",
+    "tip": "seen from the side"
+   },
+   {
+    "name": "Moves easily",
+    "tip": "keen on walks and play"
+   },
+   {
+    "name": "Steady weight",
+    "tip": "check once a month"
+   }
+  ],
+  "neverTitle": "Extra weight",
+  "never": [
+   {
+    "name": "Ribs hard to feel",
+    "tip": "under a thick layer"
+   },
+   {
+    "name": "No waist",
+    "tip": "straight or round from above"
+   },
+   {
+    "name": "Belly hangs low",
+    "tip": "no tuck from the side"
+   },
+   {
+    "name": "Pants on short walks",
+    "tip": "tires quickly"
+   },
+   {
+    "name": "Fat pads",
+    "tip": "at the base of the tail"
+   }
+  ],
+  "carefulTitle": "Too thin? Call your vet",
+  "careful": [
+   {
+    "name": "Bones show",
+    "tip": "ribs and hips easy to see"
+   },
+   {
+    "name": "Weight loss",
+    "tip": "with no diet change"
+   },
+   {
+    "name": "Eating less",
+    "tip": "or eating but still thin"
+   }
+  ],
+  "note": "Before any diet, ask your vet for your dog’s ideal weight.",
+  "file": "pc-w5-08-overweight-dog-check"
+ },
+ {
+  "layout": "schedule",
+  "category": "safety",
+  "art": "puppy",
+  "title": "Winter *Paw Care* for Dogs",
+  "subtitle": "Salt, ice and dry pads: what to do on every walk.",
+  "rows": [
+   {
+    "age": "Before",
+    "unit": "the walk",
+    "points": [
+     "*Trim the fur* between the pads",
+     "Rub on a dog-safe paw balm",
+     "Booties, if your dog accepts them"
+    ]
+   },
+   {
+    "age": "During",
+    "unit": "the walk",
+    "points": [
+     "Walk on *snow or grass*, not salt",
+     "Stop if they lift a paw or limp"
+    ]
+   },
+   {
+    "age": "After",
+    "unit": "the walk",
+    "points": [
+     "*Wipe paws* with warm water",
+     "Dry well between the toes",
+     "Check for cuts and ice balls"
+    ]
+   },
+   {
+    "age": "Weekly",
+    "unit": "check",
+    "points": [
+     "*Look for cracks* or redness",
+     "Keep nails short for grip"
+    ]
+   },
+   {
+    "age": "Never",
+    "unit": "do this",
+    "points": [
+     "Let them *lick road salt* or grit",
+     "Use human creams or heat on paws"
+    ]
+   }
+  ],
+  "note": "Cracked, bleeding or sore pads? Call your vet.",
+  "file": "pc-w5-09-winter-dog-paw-care"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "*Sweet Potato* Dog Biscuits",
+  "subtitle": "3 ingredients, about 40 crunchy bites.",
+  "chips": [
+   [
+    "Prep",
+    "15 min"
+   ],
+   [
+    "Bake",
+    "30 min"
+   ],
+   [
+    "Makes",
+    "about 40"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "1",
+    "cup cooked sweet potato, mashed, no skin"
+   ],
+   [
+    "2",
+    "cups oat flour"
+   ],
+   [
+    "1",
+    "egg"
+   ]
+  ],
+  "steps": [
+   "Heat oven to *350°F (175°C)*; line a tray",
+   "Mash the sweet potato with the egg",
+   "Stir in the flour to a *soft dough*",
+   "Roll *¼ inch* thick; cut small shapes",
+   "Bake *30 min*, then cool in the oven",
+   "Tin for *1 week*, freezer 3 months"
+  ],
+  "note": "Plain sweet potato only: no butter, sugar or spice.",
+  "file": "pc-w5-10-sweet-potato-dog-biscuits"
+ },
+ {
+  "layout": "checklist",
+  "category": "kitten",
+  "art": "kitten",
+  "title": "*Foster Kitten* Room Setup",
+  "subtitle": "16 things to get ready before the kittens arrive.",
+  "groups": [
+   {
+    "name": "Safe room",
+    "items": [
+     "Small, warm, easy to clean",
+     "Cables and gaps blocked",
+     "Washable bedding",
+     "Hiding box or carrier"
+    ]
+   },
+   {
+    "name": "Food & water",
+    "items": [
+     "Food from the rescue",
+     "Shallow water bowls",
+     "Kitchen scale for weigh-ins",
+     "Notebook for meals"
+    ]
+   },
+   {
+    "name": "Litter",
+    "items": [
+     "Low-sided litter tray",
+     "Unscented, non-clumping litter",
+     "Scoop and bags",
+     "A spare tray"
+    ]
+   },
+   {
+    "name": "Health & play",
+    "items": [
+     "Rescue vet’s phone number",
+     "Wand toy and balls",
+     "Kept apart from your pets",
+     "Hand soap by the door"
+    ]
+   }
+  ],
+  "file": "pc-w5-11-foster-kittens-setup"
+ },
+ {
+  "layout": "schedule",
+  "category": "training",
+  "art": "puppy",
+  "title": "*Clicker Training* Basics",
+  "subtitle": "From the first click to new tricks, step by step.",
+  "rows": [
+   {
+    "age": "Day 1",
+    "unit": "charge it",
+    "points": [
+     "*Click, then treat*: 10 times",
+     "Twice a day, no cue yet",
+     "They learn: click = treat"
+    ]
+   },
+   {
+    "age": "Day 2",
+    "unit": "first click",
+    "points": [
+     "*Click a sit* the moment it happens",
+     "Treat within 2 seconds"
+    ]
+   },
+   {
+    "age": "Week 1",
+    "unit": "small steps",
+    "points": [
+     "*Click tiny steps*: look, touch, down",
+     "One skill at a time, 5 minutes"
+    ]
+   },
+   {
+    "age": "Week 2",
+    "unit": "add a cue",
+    "points": [
+     "*Add a word* once it’s reliable",
+     "Then click, treat, repeat"
+    ]
+   },
+   {
+    "age": "Week 3",
+    "unit": "and on",
+    "points": [
+     "*Fade the clicker* for known cues",
+     "Keep it for new tricks"
+    ]
+   }
+  ],
+  "note": "Noise-shy dog? Use a soft clicker or a short word like “yes!”",
+  "file": "pc-w5-12-clicker-training-basics"
+ },
+ {
+  "layout": "schedule",
+  "category": "diy",
+  "art": "puppy",
+  "title": "A Week for a *Bored Dog*",
+  "subtitle": "One 10-minute idea a day, no shopping needed.",
+  "rows": [
+   {
+    "age": "Mon",
+    "unit": "sniff",
+    "points": [
+     "*Scatter feed* breakfast on the grass",
+     "Or across a towel indoors"
+    ]
+   },
+   {
+    "age": "Tue",
+    "unit": "chew",
+    "points": [
+     "*Frozen Kong* or a lick mat",
+     "Calm time after a walk"
+    ]
+   },
+   {
+    "age": "Wed",
+    "unit": "think",
+    "points": [
+     "*Muffin tin puzzle*: treats under balls"
+    ]
+   },
+   {
+    "age": "Thu",
+    "unit": "learn",
+    "points": [
+     "*One new trick*: spin, touch or bow"
+    ]
+   },
+   {
+    "age": "Fri",
+    "unit": "explore",
+    "points": [
+     "*A new walk route*, with time to sniff"
+    ]
+   },
+   {
+    "age": "Sat",
+    "unit": "play",
+    "points": [
+     "*Hide and seek* with the family"
+    ]
+   },
+   {
+    "age": "Sun",
+    "unit": "shred",
+    "points": [
+     "*Box shred*: treats in a paper-filled box",
+     "Calm cuddles after"
+    ]
+   }
+  ],
+  "note": "Boredom often looks like chewing, barking or digging.",
+  "file": "pc-w5-13-bored-dog-7-day-plan"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "bowl",
+  "title": "*Chicken Jerky* for Dogs",
+  "stepsTitle": "How to make it",
+  "subtitle": "1 ingredient, a low oven and a little patience.",
+  "chips": [
+   [
+    "Prep",
+    "15 min"
+   ],
+   [
+    "Bake",
+    "2–3 hours"
+   ],
+   [
+    "Makes",
+    "1 jar"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "2",
+    "boneless, skinless chicken breasts"
+   ],
+   [
+    "✓",
+    "That’s all: no salt, oil or seasoning"
+   ]
+  ],
+  "steps": [
+   "Heat oven to *200°F (95°C)*; rack on a tray",
+   "Freeze the chicken *1 hour* to slice easily",
+   "Trim the fat; slice *⅛ inch* thin",
+   "Lay strips on the rack, not touching",
+   "Bake *2–3 hours* until dry right through",
+   "Fridge *2 weeks*, freezer 3 months"
+  ],
+  "note": "Snap one: dry right through. Wash up well after raw chicken.",
+  "file": "pc-w5-14-chicken-jerky-for-dogs"
+ },
+ {
+  "layout": "safelist",
+  "category": "training",
+  "art": "puppy",
+  "title": "Separation *Anxiety* in Dogs",
+  "subtitle": "Signs to spot, and small steps that help.",
+  "safeTitle": "What helps",
+  "safe": [
+   {
+    "name": "Tiny absences",
+    "tip": "seconds, then minutes"
+   },
+   {
+    "name": "Calm goodbyes",
+    "tip": "and calm hellos"
+   },
+   {
+    "name": "A walk first",
+    "tip": "tired dogs settle better"
+   },
+   {
+    "name": "A long chew",
+    "tip": "only when you leave"
+   },
+   {
+    "name": "A cosy safe spot",
+    "tip": "bed, blanket, your T-shirt"
+   }
+  ],
+  "neverTitle": "What to avoid",
+  "never": [
+   {
+    "name": "Telling off",
+    "tip": "it adds to the fear"
+   },
+   {
+    "name": "Long first goodbyes",
+    "tip": "build up slowly"
+   },
+   {
+    "name": "Big fuss at the door",
+    "tip": "keep it boring"
+   },
+   {
+    "name": "Hours alone",
+    "tip": "before they’re ready"
+   },
+   {
+    "name": "Forcing the crate",
+    "tip": "if it causes panic"
+   }
+  ],
+  "carefulTitle": "Signs to watch",
+  "careful": [
+   {
+    "name": "Howling",
+    "tip": "soon after you leave"
+   },
+   {
+    "name": "Chewed doors",
+    "tip": "or scratched exits"
+   },
+   {
+    "name": "Accidents",
+    "tip": "only when alone"
+   }
+  ],
+  "note": "Severe panic or injuries? Ask your vet or a qualified behaviourist.",
+  "file": "pc-w5-15-separation-anxiety-in-dogs"
+ },
+ {
+  "layout": "names",
+  "category": "names",
+  "art": "kitten",
+  "title": "*Cute Names* for Kittens",
+  "subtitle": "36 tiny, sweet and silly ideas.",
+  "groups": [
+   {
+    "name": "Tiny & sweet",
+    "items": [
+     "Button",
+     "Pip",
+     "Tink",
+     "Dot",
+     "Mimi",
+     "Poppy",
+     "Bitsy",
+     "Wren",
+     "Pixie",
+     "Lulu",
+     "Fern",
+     "Kit"
+    ]
+   },
+   {
+    "name": "Soft & fluffy",
+    "items": [
+     "Cloud",
+     "Fluff",
+     "Velvet",
+     "Willow",
+     "Snuggles",
+     "Feather",
+     "Puff",
+     "Cotton",
+     "Bunny",
+     "Misty",
+     "Downy",
+     "Plush"
+    ]
+   },
+   {
+    "name": "Silly & fun",
+    "items": [
+     "Purrlock",
+     "Meowzart",
+     "Catsby",
+     "Ziggy",
+     "Wobbles",
+     "Bonkers",
+     "Hiccup",
+     "Zoomie",
+     "Gizmo",
+     "Squeak",
+     "Fidget",
+     "Rascal"
+    ]
+   }
+  ],
+  "file": "pc-w5-16-cute-names-for-kittens"
+ },
+ {
+  "layout": "safelist",
+  "category": "safety",
+  "art": "kitten",
+  "title": "*Winter* Cat Safety",
+  "subtitle": "Keep indoor and outdoor cats warm and safe.",
+  "safeTitle": "Keep them cosy",
+  "safe": [
+   {
+    "name": "Warm beds",
+    "tip": "off the floor, out of draughts"
+   },
+   {
+    "name": "Window perch",
+    "tip": "a sunny spot to nap"
+   },
+   {
+    "name": "Indoors at night",
+    "tip": "above all in a freeze"
+   },
+   {
+    "name": "Fresh water",
+    "tip": "check outdoor bowls for ice"
+   },
+   {
+    "name": "Extra play",
+    "tip": "to keep moving indoors"
+   }
+  ],
+  "neverTitle": "Winter dangers",
+  "never": [
+   {
+    "name": "Antifreeze",
+    "tip": "sweet-tasting and deadly"
+   },
+   {
+    "name": "Car engines",
+    "tip": "cats curl up there to keep warm"
+   },
+   {
+    "name": "Open fires",
+    "tip": "always use a guard"
+   },
+   {
+    "name": "Road salt",
+    "tip": "wipe paws after outings"
+   },
+   {
+    "name": "Space heaters",
+    "tip": "burns and tip-overs"
+   }
+  ],
+  "carefulTitle": "Check every day",
+  "careful": [
+   {
+    "name": "Tap the car",
+    "tip": "before you start the engine"
+   },
+   {
+    "name": "Paws",
+    "tip": "look for cold or cracks"
+   },
+   {
+    "name": "Older cats",
+    "tip": "need extra warmth"
+   }
+  ],
+  "note": "Antifreeze? Call your vet or ASPCA Poison Control (888) 426-4435.",
+  "file": "pc-w5-17-winter-cat-safety"
+ },
+ {
+  "layout": "schedule",
+  "category": "dogcare",
+  "art": "puppy",
+  "title": "Dog *Ear Cleaning*, Gently",
+  "subtitle": "A calm weekly routine. Ask your vet which cleaner to use.",
+  "rows": [
+   {
+    "age": "Look",
+    "unit": "every week",
+    "points": [
+     "*Pale pink*, clean and no smell",
+     "Floppy ears need it most"
+    ]
+   },
+   {
+    "age": "Gather",
+    "unit": "first",
+    "points": [
+     "*Vet-approved* ear cleaner",
+     "Cotton pads, never cotton buds",
+     "Treats and a towel"
+    ]
+   },
+   {
+    "age": "Clean",
+    "unit": "2 minutes",
+    "points": [
+     "*Fill the ear* as the label says",
+     "Massage the base for 20 seconds",
+     "Let them shake; wipe the outer ear"
+    ]
+   },
+   {
+    "age": "Dry",
+    "unit": "after swims",
+    "points": [
+     "*Dry the ears* gently with a towel"
+    ]
+   },
+   {
+    "age": "Call",
+    "unit": "your vet",
+    "points": [
+     "*Redness, smell* or dark wax",
+     "Head shaking, scratching or pain"
+    ]
+   }
+  ],
+  "note": "Never clean a sore or smelly ear: get it checked first.",
+  "file": "pc-w5-18-dog-ear-cleaning"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "Baked *Apple Chips* for Dogs",
+  "subtitle": "A crunchy, low-fat treat with 1 ingredient.",
+  "chips": [
+   [
+    "Prep",
+    "10 min"
+   ],
+   [
+    "Bake",
+    "2 hours"
+   ],
+   [
+    "Makes",
+    "about 30"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "2",
+    "apples, any sweet kind"
+   ],
+   [
+    "✓",
+    "That’s all: no sugar or spice"
+   ]
+  ],
+  "steps": [
+   "Heat oven to *225°F (110°C)*; line 2 trays",
+   "Wash; *cut out the core and seeds*",
+   "Slice *⅛ inch* thin, across the apple",
+   "Lay flat in one layer, not touching",
+   "Bake *2 hours*, turning halfway",
+   "Cool until crisp; tin for *1 week*"
+  ],
+  "note": "Never feed the seeds or core. Keep treats small.",
+  "file": "pc-w5-19-baked-apple-chips-for-dogs"
+ },
+ {
+  "layout": "tips",
+  "category": "diy",
+  "art": "yarn",
+  "title": "DIY Cat *Wand Toy*",
+  "subtitle": "A stick, fleece strips and 15 minutes.",
+  "tips": [
+   [
+    "Find a stick",
+    "A wooden dowel about 2 feet long, sanded."
+   ],
+   [
+    "Cut fleece strips",
+    "Old fleece or a T-shirt, 1 inch wide."
+   ],
+   [
+    "Make a bundle",
+    "Five strips, folded in half."
+   ],
+   [
+    "Tie it tight",
+    "Wrap the middle with a strip; double-knot."
+   ],
+   [
+    "Add a cord",
+    "Short and strong, about 1 foot long."
+   ],
+   [
+    "Fix it to the stick",
+    "Tie through a drilled hole, then tape over."
+   ],
+   [
+    "Play like prey",
+    "Hide it, twitch it, let it “escape”."
+   ],
+   [
+    "Let them catch it",
+    "End every game with a win and a treat."
+   ]
+  ],
+  "note": "Play together, then put it away: cords can be swallowed.",
+  "file": "pc-w5-20-diy-cat-wand-toy"
+ },
+ {
+  "layout": "safelist",
+  "category": "kitten",
+  "art": "kitten",
+  "title": "Safe *Kitten Play*",
+  "subtitle": "Fun that teaches gentle paws, not biting hands.",
+  "safeTitle": "Great for play",
+  "safe": [
+   {
+    "name": "Wand toys",
+    "tip": "keep hands far away"
+   },
+   {
+    "name": "Kicker toys",
+    "tip": "for bunny kicks"
+   },
+   {
+    "name": "Paper balls",
+    "tip": "to bat and chase"
+   },
+   {
+    "name": "Boxes and tunnels",
+    "tip": "to pounce from"
+   },
+   {
+    "name": "Short sessions",
+    "tip": "2–3 times a day"
+   }
+  ],
+  "neverTitle": "Please don’t",
+  "never": [
+   {
+    "name": "Hands as toys",
+    "tip": "it teaches biting"
+   },
+   {
+    "name": "String or hair ties",
+    "tip": "left out after play"
+   },
+   {
+    "name": "Rough play",
+    "tip": "or chasing to scare"
+   },
+   {
+    "name": "Telling off",
+    "tip": "just stop the game"
+   },
+   {
+    "name": "Rubber bands",
+    "tip": "easy to swallow"
+   }
+  ],
+  "carefulTitle": "Okay with care",
+  "careful": [
+   {
+    "name": "Laser pointer",
+    "tip": "end on a toy they can catch"
+   },
+   {
+    "name": "Feather toys",
+    "tip": "with you only"
+   },
+   {
+    "name": "Catnip",
+    "tip": "often from 6 months"
+   }
+  ],
+  "note": "Bitten? Freeze, go quiet and swap in a toy.",
+  "file": "pc-w5-21-safe-kitten-play"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "*Tuna Fudge* for Dogs",
+  "subtitle": "Soft, smelly and perfect for training.",
+  "chips": [
+   [
+    "Prep",
+    "5 min"
+   ],
+   [
+    "Bake",
+    "20 min"
+   ],
+   [
+    "Makes",
+    "about 100"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "1",
+    "tin tuna in water (5 oz), not drained"
+   ],
+   [
+    "1",
+    "egg"
+   ],
+   [
+    "½",
+    "cup oat flour"
+   ]
+  ],
+  "steps": [
+   "Heat oven to *350°F (175°C)*; line an 8-inch tin",
+   "Blend the tuna, its water and the egg",
+   "Stir in the flour to a *thick batter*",
+   "Spread flat; *bake 20 min* until firm",
+   "Cool, then cut into *tiny squares*",
+   "Fridge *4 days*, freezer 2 months"
+  ],
+  "note": "Tuna in water with no added salt, as an occasional treat only.",
+  "file": "pc-w5-22-tuna-fudge-dog-treats"
+ },
+ {
+  "layout": "tips",
+  "category": "training",
+  "art": "puppy",
+  "title": "Crate Training an *Older Dog*",
+  "subtitle": "Adult or rescue? Go slower, make it their idea.",
+  "tips": [
+   [
+    "Pick the right size",
+    "Room to stand, turn and stretch out."
+   ],
+   [
+    "Make it cosy",
+    "A soft bed, and a cover over three sides."
+   ],
+   [
+    "Door open, always",
+    "Let them explore it on their own."
+   ],
+   [
+    "Treat trail",
+    "Scatter treats near it, then inside."
+   ],
+   [
+    "Meals in the crate",
+    "Bowl at the back, door still open."
+   ],
+   [
+    "Close it briefly",
+    "Seconds at first, while you sit nearby."
+   ],
+   [
+    "Build up slowly",
+    "A minute more each time, with a chew."
+   ],
+   [
+    "Never a punishment",
+    "A safe den, not a time-out."
+   ]
+  ],
+  "note": "Panting, drooling or trying to escape? Slow down and ask your vet.",
+  "file": "pc-w5-23-crate-training-older-dog"
+ },
+ {
+  "layout": "names",
+  "category": "names",
+  "art": "puppy",
+  "title": "*Food Names* for Pets",
+  "subtitle": "36 tasty ideas for puppies and kittens.",
+  "groups": [
+   {
+    "name": "Sweet treats",
+    "items": [
+     "Cookie",
+     "Muffin",
+     "Honey",
+     "Maple",
+     "Cupcake",
+     "Brownie",
+     "Toffee",
+     "Waffles",
+     "Mochi",
+     "Sprinkles",
+     "Peaches",
+     "Fudge"
+    ]
+   },
+   {
+    "name": "Savoury bites",
+    "items": [
+     "Nacho",
+     "Pickles",
+     "Dumpling",
+     "Meatball",
+     "Bagel",
+     "Pretzel",
+     "Tater",
+     "Noodle",
+     "Biscuit",
+     "Gnocchi",
+     "Sushi",
+     "Taco"
+    ]
+   },
+   {
+    "name": "Fruit & veg",
+    "items": [
+     "Olive",
+     "Kiwi",
+     "Mango",
+     "Bean",
+     "Pea",
+     "Fig",
+     "Radish",
+     "Basil",
+     "Plum",
+     "Sprout",
+     "Berry",
+     "Pumpkin"
+    ]
+   }
+  ],
+  "note": "Just names: not all of these foods are safe for pets!",
+  "file": "pc-w5-24-food-names-for-pets"
+ },
+ {
+  "layout": "checklist",
+  "category": "safety",
+  "art": "bowl",
+  "title": "Pet *First Aid* Kit",
+  "subtitle": "16 things to pack for dogs and cats.",
+  "groups": [
+   {
+    "name": "Wound care",
+    "items": [
+     "Gauze pads and rolls",
+     "Self-cling bandage",
+     "Blunt-tip scissors",
+     "Saline wound wash"
+    ]
+   },
+   {
+    "name": "Tools",
+    "items": [
+     "Tick remover",
+     "Tweezers",
+     "Digital thermometer",
+     "Disposable gloves"
+    ]
+   },
+   {
+    "name": "Handling",
+    "items": [
+     "Soft muzzle that fits",
+     "Spare lead and collar",
+     "Old towel or blanket",
+     "Torch"
+    ]
+   },
+   {
+    "name": "Numbers & papers",
+    "items": [
+     "Your vet’s number",
+     "24-hour vet",
+     "Poison Control (888) 426-4435",
+     "Vaccine record"
+    ]
+   }
+  ],
+  "file": "pc-w5-25-pet-first-aid-kit"
+ },
+ {
+  "layout": "recipe",
+  "category": "treats",
+  "art": "biscuits",
+  "title": "*Peanut Butter* Carob Cookies",
+  "subtitle": "The dog-safe “chocolate chip” cookie.",
+  "chips": [
+   [
+    "Prep",
+    "15 min"
+   ],
+   [
+    "Bake",
+    "15 min"
+   ],
+   [
+    "Makes",
+    "about 24"
+   ]
+  ],
+  "ingTitle": "You need",
+  "ingredients": [
+   [
+    "½",
+    "cup xylitol-free peanut butter"
+   ],
+   [
+    "1½",
+    "cups whole wheat flour"
+   ],
+   [
+    "1",
+    "egg, plus ⅓ cup water"
+   ],
+   [
+    "¼",
+    "cup carob chips, no added sugar"
+   ]
+  ],
+  "steps": [
+   "Heat oven to *350°F (175°C)*; line a tray",
+   "Mix peanut butter, egg and water",
+   "Stir in the flour, then *the carob chips*",
+   "Roll into balls; *flatten with a fork*",
+   "Bake *15 min*, until golden at the edges",
+   "Cool fully; tin *1 week*, freezer 3 months"
+  ],
+  "note": "Check the label: no xylitol (birch sugar). Carob only, never chocolate.",
+  "file": "pc-w5-26-peanut-butter-carob-cookies"
+ },
+ {
+  "layout": "tips",
+  "category": "kitten",
+  "art": "kitten",
+  "title": "Cats *Scratching* Furniture?",
+  "subtitle": "8 kind fixes that give claws a better place to go.",
+  "tips": [
+   [
+    "Scratching is normal",
+    "It cleans claws, stretches and marks home."
+   ],
+   [
+    "Tall, sturdy posts",
+    "Long enough to stretch, heavy so it won’t wobble."
+   ],
+   [
+    "Put them in the way",
+    "Next to the sofa and where they wake up."
+   ],
+   [
+    "Try every texture",
+    "Sisal, cardboard and carpet, upright and flat."
+   ],
+   [
+    "Make the sofa dull",
+    "A throw or double-sided tape on favourite spots."
+   ],
+   [
+    "Reward the post",
+    "A treat and praise each time they use it."
+   ],
+   [
+    "Trim the tips",
+    "Short nails do less damage."
+   ],
+   [
+    "Catnip helps",
+    "Rub a little on the new post."
+   ]
+  ],
+  "note": "Never declaw and never punish: just redirect to the post.",
+  "file": "pc-w5-27-cat-scratching-furniture"
+ },
+ {
+  "layout": "tips",
+  "category": "diy",
+  "art": "puppy",
+  "title": "DIY *Flirt Pole* for Dogs",
+  "subtitle": "A tug toy on a stick: big exercise, small space.",
+  "tips": [
+   [
+    "Pick a pole",
+    "A 3-foot PVC pipe or a sturdy dowel."
+   ],
+   [
+    "Add a strong cord",
+    "Bungee or rope, about 3 feet long."
+   ],
+   [
+    "Tie on a toy",
+    "A fleece tug or an old rope toy."
+   ],
+   [
+    "Tape the grip",
+    "Wrap the handle so it won’t slip."
+   ],
+   [
+    "Start with a sit",
+    "The game begins on your cue."
+   ],
+   [
+    "Keep it low",
+    "Circles on the ground, no high jumps."
+   ],
+   [
+    "Let them win",
+    "Every few chases they get to catch it."
+   ],
+   [
+    "End with “drop”",
+    "Swap for a treat, then put it away."
+   ]
+  ],
+  "note": "Not for puppies under 1 year or dogs with sore joints: ask your vet.",
+  "file": "pc-w5-28-diy-flirt-pole"
+ }
+]
