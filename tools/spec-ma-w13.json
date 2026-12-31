@@ -1,0 +1,1346 @@
+[
+ {
+  "file": "ma-w13-01.png",
+  "format": "spread",
+  "kicker": "Motivation tarot spread",
+  "headline": "Motivation\nTarot Spread",
+  "sub": "4 cards to find your spark",
+  "cards": [
+   [
+    "I",
+    "Spark",
+    "What lights me up?"
+   ],
+   [
+    "II",
+    "Block",
+    "What slows me down?"
+   ],
+   [
+    "III",
+    "Fuel",
+    "What gives me energy?"
+   ],
+   [
+    "IV",
+    "Step",
+    "What can I do today?"
+   ]
+  ],
+  "steps": [
+   "Hold your goal in mind.",
+   "Lay four cards from left to right.",
+   "Read each card as a prompt, not a promise."
+  ]
+ },
+ {
+  "file": "ma-w13-02.png",
+  "format": "kit",
+  "kicker": "Free printable",
+  "headline": "Birth Chart\nCheat Sheet",
+  "sub": "12 signs and 10 planets on one page",
+  "page": "birth-chart-cheat-sheet",
+  "banner": "6 printable pages · midnightalmanac.com",
+  "back": "12-houses"
+ },
+ {
+  "file": "ma-w13-03.png",
+  "format": "table",
+  "kicker": "Zodiac signs colors",
+  "headline": "Zodiac Signs\nColors",
+  "sub": "A color mood for each sign",
+  "colA": "SIGN",
+  "colB": "COLOR · MOOD",
+  "note": "Color links vary by tradition. Use what feels right.",
+  "rows": [
+   [
+    "Aries",
+    "Red · bold and energetic"
+   ],
+   [
+    "Taurus",
+    "Green · calm and grounded"
+   ],
+   [
+    "Gemini",
+    "Yellow · bright and curious"
+   ],
+   [
+    "Cancer",
+    "Silver · soft and protective"
+   ],
+   [
+    "Leo",
+    "Gold · warm and radiant"
+   ],
+   [
+    "Virgo",
+    "Earth tones · neat and practical"
+   ],
+   [
+    "Libra",
+    "Pink · graceful and balanced"
+   ],
+   [
+    "Scorpio",
+    "Deep red · intense and private"
+   ],
+   [
+    "Sagittarius",
+    "Purple · free and adventurous"
+   ],
+   [
+    "Capricorn",
+    "Brown · steady and driven"
+   ],
+   [
+    "Aquarius",
+    "Electric blue · original thinker"
+   ],
+   [
+    "Pisces",
+    "Sea green · dreamy and gentle"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w13-04.png",
+  "format": "iconlist",
+  "kicker": "Moon phases energy",
+  "headline": "Moon Phases\nEnergy",
+  "sub": "How each phase can feel",
+  "rows": [
+   [
+    "New Moon",
+    "Quiet, still, a blank page",
+    "new"
+   ],
+   [
+    "Waxing Crescent",
+    "Energy begins to build",
+    "waxing-crescent"
+   ],
+   [
+    "First Quarter",
+    "Push through, take action",
+    "first-quarter"
+   ],
+   [
+    "Waxing Gibbous",
+    "Fine-tune, keep going",
+    "waxing-gibbous"
+   ],
+   [
+    "Full Moon",
+    "Energy peaks, bright and full",
+    "full"
+   ],
+   [
+    "Waning Gibbous",
+    "Share and give thanks",
+    "waning-gibbous"
+   ],
+   [
+    "Last Quarter",
+    "Let go, clear space",
+    "last-quarter"
+   ],
+   [
+    "Waning Crescent",
+    "Slow down, rest, restore",
+    "waning-crescent"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w13-05.png",
+  "format": "card",
+  "kicker": "Tarot card meanings",
+  "numeral": "VII",
+  "arcana": "MINOR ARCANA · CUPS",
+  "name": "Seven of Cups",
+  "sub": "Tarot card meaning",
+  "desc": "A figure faces seven cups floating in clouds, each holding a different vision.",
+  "upright": [
+   "Choices",
+   "Imagination",
+   "Wishful thinking",
+   "Temptation"
+  ],
+  "reversed": [
+   "Clarity",
+   "Choosing",
+   "Reality check",
+   "Disillusion"
+  ],
+  "rows": [
+   [
+    "In love",
+    "Dreams are lovely, so check what is real"
+   ],
+   [
+    "In career",
+    "Many options, so weigh them"
+   ],
+   [
+    "As advice",
+    "Focus on one choice at a time"
+   ],
+   [
+    "Yes or no",
+    "Maybe"
+   ]
+  ],
+  "note": "Rider-Waite-Smith deck · Minor Arcana in order, one card at a time"
+ },
+ {
+  "file": "ma-w13-06.png",
+  "format": "iconlist",
+  "kicker": "Moon phases tarot",
+  "headline": "Moon Phases\nTarot",
+  "sub": "One card to reflect on per phase",
+  "rows": [
+   [
+    "New Moon",
+    "The Fool · a fresh start",
+    "new"
+   ],
+   [
+    "Waxing Crescent",
+    "The Magician · first steps",
+    "waxing-crescent"
+   ],
+   [
+    "First Quarter",
+    "The Chariot · push forward",
+    "first-quarter"
+   ],
+   [
+    "Waxing Gibbous",
+    "The Hermit · refine inside",
+    "waxing-gibbous"
+   ],
+   [
+    "Full Moon",
+    "The Sun · joy at its peak",
+    "full"
+   ],
+   [
+    "Waning Gibbous",
+    "Temperance · share and balance",
+    "waning-gibbous"
+   ],
+   [
+    "Last Quarter",
+    "Death · endings, release",
+    "last-quarter"
+   ],
+   [
+    "Waning Crescent",
+    "The Star · rest and heal",
+    "waning-crescent"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w13-07.png",
+  "format": "kit",
+  "kicker": "Free printable",
+  "headline": "12 Houses of\nAstrology",
+  "sub": "Areas of life and natural signs",
+  "page": "12-houses",
+  "banner": "6 printable pages · midnightalmanac.com"
+ },
+ {
+  "file": "ma-w13-08.png",
+  "format": "glossary",
+  "kicker": "Zodiac glossary",
+  "headline": "Zodiac\nTerms",
+  "sub": "18 words about the 12 signs",
+  "terms": [
+   [
+    "Zodiac",
+    "the 12-sign sky belt"
+   ],
+   [
+    "Ecliptic",
+    "the Sun's yearly path"
+   ],
+   [
+    "Tropical",
+    "signs set by seasons"
+   ],
+   [
+    "Sidereal",
+    "signs set by stars"
+   ],
+   [
+    "Sun sign",
+    "your birth-date sign"
+   ],
+   [
+    "Cusp",
+    "the edge between signs"
+   ],
+   [
+    "Decan",
+    "a 10° slice of a sign"
+   ],
+   [
+    "Element",
+    "fire, earth, air, water"
+   ],
+   [
+    "Modality",
+    "cardinal, fixed, mutable"
+   ],
+   [
+    "Polarity",
+    "yang and yin energy"
+   ],
+   [
+    "Ruler",
+    "the planet tied to a sign"
+   ],
+   [
+    "Cardinal",
+    "starts a season"
+   ],
+   [
+    "Fixed",
+    "holds a season steady"
+   ],
+   [
+    "Mutable",
+    "closes and shifts a season"
+   ],
+   [
+    "Ingress",
+    "the Sun entering a sign"
+   ],
+   [
+    "Season",
+    "about a month per sign"
+   ],
+   [
+    "Opposite",
+    "the sign across the wheel"
+   ],
+   [
+    "Symbol",
+    "the glyph for a sign"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w13-09.png",
+  "format": "spread",
+  "kicker": "Clarity tarot spread",
+  "headline": "Clarity\nTarot Spread",
+  "sub": "3 cards to clear the fog",
+  "cards": [
+   [
+    "I",
+    "Fog",
+    "What feels unclear?"
+   ],
+   [
+    "II",
+    "Truth",
+    "What do I already know?"
+   ],
+   [
+    "III",
+    "Next",
+    "What is my next step?"
+   ]
+  ],
+  "steps": [
+   "Name the question you want clarity on.",
+   "Lay three cards from left to right.",
+   "Read each card as a prompt, not a promise."
+  ]
+ },
+ {
+  "file": "ma-w13-10.png",
+  "format": "table",
+  "kicker": "Angular houses",
+  "headline": "Angular Houses\nin Astrology",
+  "sub": "Angular, succedent and cadent",
+  "colA": "HOUSE",
+  "colB": "TYPE · THEME",
+  "note": "Angular: 1, 4, 7, 10 · Succedent: 2, 5, 8, 11 · Cadent: 3, 6, 9, 12",
+  "rows": [
+   [
+    "1st house",
+    "Angular · self and identity"
+   ],
+   [
+    "2nd house",
+    "Succedent · values and resources"
+   ],
+   [
+    "3rd house",
+    "Cadent · communication, learning"
+   ],
+   [
+    "4th house",
+    "Angular · home and roots"
+   ],
+   [
+    "5th house",
+    "Succedent · creativity and joy"
+   ],
+   [
+    "6th house",
+    "Cadent · routines and daily work"
+   ],
+   [
+    "7th house",
+    "Angular · partnerships"
+   ],
+   [
+    "8th house",
+    "Succedent · shared resources"
+   ],
+   [
+    "9th house",
+    "Cadent · beliefs and travel"
+   ],
+   [
+    "10th house",
+    "Angular · career, public life"
+   ],
+   [
+    "11th house",
+    "Succedent · friends, community"
+   ],
+   [
+    "12th house",
+    "Cadent · rest and the hidden"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w13-11.png",
+  "format": "card",
+  "kicker": "Tarot card meanings",
+  "numeral": "VIII",
+  "arcana": "MINOR ARCANA · CUPS",
+  "name": "Eight of Cups",
+  "sub": "Tarot card meaning",
+  "desc": "A figure in a red cloak walks away from eight stacked cups toward mountains under the moon.",
+  "upright": [
+   "Walking away",
+   "Seeking meaning",
+   "Moving on",
+   "Disappointment"
+  ],
+  "reversed": [
+   "Staying put",
+   "Fear of change",
+   "Drifting",
+   "Avoidance"
+  ],
+  "rows": [
+   [
+    "In love",
+    "Leave what no longer feels true"
+   ],
+   [
+    "In career",
+    "Look for more meaning"
+   ],
+   [
+    "As advice",
+    "It is okay to move on"
+   ],
+   [
+    "Yes or no",
+    "Leaning no"
+   ]
+  ],
+  "note": "Rider-Waite-Smith deck · Minor Arcana in order, one card at a time"
+ },
+ {
+  "file": "ma-w13-12.png",
+  "format": "kit",
+  "kicker": "Free printable",
+  "headline": "Moon Phase\nMeanings",
+  "sub": "What each phase means and what to do",
+  "page": "moon-phase-meanings",
+  "banner": "6 printable pages · midnightalmanac.com"
+ },
+ {
+  "file": "ma-w13-13.png",
+  "format": "table",
+  "kicker": "Tarot card numbers",
+  "headline": "Tarot Card\nNumbers",
+  "sub": "What each number often means",
+  "colA": "NUMBER",
+  "colB": "MINOR ARCANA THEME",
+  "note": "The same number themes echo in all four suits.",
+  "rows": [
+   [
+    "Ace",
+    "New seed, a fresh start"
+   ],
+   [
+    "Two",
+    "Balance, choice, partnership"
+   ],
+   [
+    "Three",
+    "Growth, teamwork, first results"
+   ],
+   [
+    "Four",
+    "Stability, rest, structure"
+   ],
+   [
+    "Five",
+    "Conflict, change, challenge"
+   ],
+   [
+    "Six",
+    "Harmony, help, moving forward"
+   ],
+   [
+    "Seven",
+    "Reflection, strategy, patience"
+   ],
+   [
+    "Eight",
+    "Movement, effort, mastery"
+   ],
+   [
+    "Nine",
+    "Near the finish, resilience"
+   ],
+   [
+    "Ten",
+    "Completion, a cycle closing"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w13-14.png",
+  "format": "kit",
+  "kicker": "Free printable",
+  "headline": "Major Arcana\nMeanings",
+  "sub": "All 22 Major Arcana, upright, on one page",
+  "page": "major-arcana-meanings",
+  "banner": "6 printable pages · midnightalmanac.com",
+  "back": "tarot-journal-page"
+ },
+ {
+  "file": "ma-w13-15.png",
+  "format": "iconlist",
+  "kicker": "Aquarius season",
+  "headline": "Aquarius\nSeason",
+  "sub": "Starts around Jan 20 · 6 themes",
+  "rows": [
+   [
+    "Fresh ideas",
+    "Try something a little different",
+    ""
+   ],
+   [
+    "Big picture",
+    "Zoom out on your goals",
+    ""
+   ],
+   [
+    "Community",
+    "Reach out to friends and groups",
+    ""
+   ],
+   [
+    "Originality",
+    "Make room for your own style",
+    ""
+   ],
+   [
+    "Curiosity",
+    "Learn something new",
+    ""
+   ],
+   [
+    "Future vision",
+    "Sketch your hopes for the year",
+    ""
+   ]
+  ]
+ },
+ {
+  "file": "ma-w13-16.png",
+  "format": "table",
+  "kicker": "Moon phases illumination",
+  "headline": "Moon Phases\nIllumination",
+  "sub": "How much of the moon is lit",
+  "colA": "PHASE",
+  "colB": "HOW MUCH IS LIT",
+  "note": "Lit share is of the face we see from Earth.",
+  "rows": [
+   [
+    "New Moon",
+    "Almost 0% lit, dark sky"
+   ],
+   [
+    "Crescent",
+    "Under 50% lit, a thin sliver"
+   ],
+   [
+    "Quarter",
+    "About 50% lit, half moon"
+   ],
+   [
+    "Gibbous",
+    "Over 50% lit, nearly full"
+   ],
+   [
+    "Full Moon",
+    "About 100% lit, fully round"
+   ],
+   [
+    "Waxing",
+    "Lit share grows each night"
+   ],
+   [
+    "Waning",
+    "Lit share shrinks each night"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w13-17.png",
+  "format": "glossary",
+  "kicker": "Horoscope glossary",
+  "headline": "Horoscope\nTerms",
+  "sub": "18 words from natal chart to transit",
+  "terms": [
+   [
+    "Horoscope",
+    "a chart or forecast"
+   ],
+   [
+    "Natal chart",
+    "your birth sky map"
+   ],
+   [
+    "Sun sign",
+    "your birth-date sign"
+   ],
+   [
+    "Moon sign",
+    "your emotional style"
+   ],
+   [
+    "Rising sign",
+    "your first impression"
+   ],
+   [
+    "Birth time",
+    "sets rising and houses"
+   ],
+   [
+    "Forecast",
+    "a look at coming themes"
+   ],
+   [
+    "Transit",
+    "a planet moving now"
+   ],
+   [
+    "Planet",
+    "a body in your chart"
+   ],
+   [
+    "House",
+    "one of 12 life areas"
+   ],
+   [
+    "Aspect",
+    "an angle between planets"
+   ],
+   [
+    "Retrograde",
+    "a planet seems to go back"
+   ],
+   [
+    "Ephemeris",
+    "a table of planet spots"
+   ],
+   [
+    "Cusp",
+    "where a house begins"
+   ],
+   [
+    "Angle",
+    "Asc, MC, Desc and IC"
+   ],
+   [
+    "Chart ruler",
+    "ruler of your rising sign"
+   ],
+   [
+    "Synastry",
+    "comparing two charts"
+   ],
+   [
+    "Zodiac",
+    "the 12-sign wheel"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w13-18.png",
+  "format": "kit",
+  "kicker": "Free printable",
+  "headline": "Your Tarot\nPractice Page",
+  "sub": "Question, 3 cards, and a look back",
+  "page": "tarot-journal-page",
+  "banner": "6 printable pages · midnightalmanac.com",
+  "back": "major-arcana-meanings"
+ },
+ {
+  "file": "ma-w13-19.png",
+  "format": "iconlist",
+  "kicker": "Tarot colors meaning",
+  "headline": "Tarot Colors\nMeaning",
+  "sub": "Common readings of Rider-Waite colors",
+  "rows": [
+   [
+    "Yellow",
+    "Thought, joy and sunlight",
+    ""
+   ],
+   [
+    "Blue",
+    "Emotion, intuition, water",
+    ""
+   ],
+   [
+    "Red",
+    "Passion, will, action",
+    ""
+   ],
+   [
+    "White",
+    "Purity and fresh starts",
+    ""
+   ],
+   [
+    "Green",
+    "Growth, nature, renewal",
+    ""
+   ],
+   [
+    "Gold",
+    "Spirit and high ideals",
+    ""
+   ],
+   [
+    "Black",
+    "Mystery and the unknown",
+    ""
+   ]
+  ]
+ },
+ {
+  "file": "ma-w13-20.png",
+  "format": "spread",
+  "kicker": "Closure tarot spread",
+  "headline": "Closure\nTarot Spread",
+  "sub": "4 cards to close a chapter",
+  "cards": [
+   [
+    "I",
+    "Chapter",
+    "What is ending?"
+   ],
+   [
+    "II",
+    "Lesson",
+    "What did it teach me?"
+   ],
+   [
+    "III",
+    "Weight",
+    "What can I put down?"
+   ],
+   [
+    "IV",
+    "Forward",
+    "What comes next?"
+   ]
+  ],
+  "steps": [
+   "Think of what you are closing.",
+   "Lay four cards from left to right.",
+   "Read each card as a prompt, not a promise."
+  ]
+ },
+ {
+  "file": "ma-w13-21.png",
+  "format": "spread",
+  "kicker": "Birthday tarot spread",
+  "headline": "Birthday\nTarot Spread",
+  "sub": "5 cards for your new year of life",
+  "cards": [
+   [
+    "I",
+    "Year",
+    "What defined my year?"
+   ],
+   [
+    "II",
+    "Gift",
+    "What am I proud of?"
+   ],
+   [
+    "III",
+    "Wish",
+    "What do I want next?"
+   ],
+   [
+    "IV",
+    "Care",
+    "How can I care for me?"
+   ],
+   [
+    "V",
+    "Theme",
+    "My word for the year?"
+   ]
+  ],
+  "steps": [
+   "Light a candle or take a quiet breath.",
+   "Lay five cards in a row.",
+   "Read each card as a prompt, not a promise."
+  ]
+ },
+ {
+  "file": "ma-w13-22.png",
+  "format": "kit",
+  "kicker": "Free printable",
+  "headline": "Astrology\nStarter Kit",
+  "sub": "Zodiac, moon and tarot pages to print",
+  "page": "cover",
+  "banner": "6 printable pages · midnightalmanac.com"
+ },
+ {
+  "file": "ma-w13-23.png",
+  "format": "iconlist",
+  "kicker": "Jupiter in astrology",
+  "headline": "Jupiter in\nAstrology",
+  "sub": "7 themes of the planet of growth",
+  "rows": [
+   [
+    "Growth",
+    "Expansion and learning",
+    ""
+   ],
+   [
+    "Luck",
+    "Openness to chances",
+    ""
+   ],
+   [
+    "Wisdom",
+    "Seeking meaning",
+    ""
+   ],
+   [
+    "Travel",
+    "Journeys and wide horizons",
+    ""
+   ],
+   [
+    "Generosity",
+    "Giving and sharing",
+    ""
+   ],
+   [
+    "Optimism",
+    "Hope and faith",
+    ""
+   ],
+   [
+    "Excess",
+    "Too much of a good thing",
+    ""
+   ]
+  ]
+ },
+ {
+  "file": "ma-w13-24.png",
+  "format": "kit",
+  "kicker": "Free printable",
+  "headline": "Birth Chart\nBasics",
+  "sub": "Signs, planets and a page to fill in",
+  "page": "birth-chart-cheat-sheet",
+  "banner": "6 printable pages · midnightalmanac.com",
+  "back": "12-houses"
+ },
+ {
+  "file": "ma-w13-25.png",
+  "format": "glossary",
+  "kicker": "Tarot keywords",
+  "headline": "Tarot Card\nKeywords",
+  "sub": "18 feelings and cards that often fit",
+  "terms": [
+   [
+    "Hope",
+    "The Star"
+   ],
+   [
+    "Joy",
+    "The Sun, Three of Cups"
+   ],
+   [
+    "Fear",
+    "The Moon"
+   ],
+   [
+    "Grief",
+    "Five of Cups"
+   ],
+   [
+    "Doubt",
+    "Seven of Cups"
+   ],
+   [
+    "Courage",
+    "Strength"
+   ],
+   [
+    "Change",
+    "Wheel of Fortune"
+   ],
+   [
+    "Balance",
+    "Temperance"
+   ],
+   [
+    "Rest",
+    "Four of Swords"
+   ],
+   [
+    "Pride",
+    "Six of Wands"
+   ],
+   [
+    "Love",
+    "The Lovers, Two of Cups"
+   ],
+   [
+    "Focus",
+    "The Magician"
+   ],
+   [
+    "Truth",
+    "Justice"
+   ],
+   [
+    "Intuition",
+    "The High Priestess"
+   ],
+   [
+    "Letting go",
+    "Eight of Cups"
+   ],
+   [
+    "Gratitude",
+    "Nine of Cups"
+   ],
+   [
+    "Fresh start",
+    "The Fool"
+   ],
+   [
+    "Home",
+    "Ten of Cups"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w13-26.png",
+  "format": "glossary",
+  "kicker": "Celestial aesthetic",
+  "headline": "Celestial\nAesthetic",
+  "sub": "18 words for a starry mood board",
+  "terms": [
+   [
+    "Starlight",
+    "soft silver glow"
+   ],
+   [
+    "Nebula",
+    "colorful cosmic cloud"
+   ],
+   [
+    "Constellation",
+    "stars joined by lines"
+   ],
+   [
+    "Midnight blue",
+    "deep night-sky color"
+   ],
+   [
+    "Gold foil",
+    "shimmer for details"
+   ],
+   [
+    "Crescent",
+    "a thin curve of moon"
+   ],
+   [
+    "Orbit",
+    "a path around a center"
+   ],
+   [
+    "Eclipse",
+    "one body in another's shade"
+   ],
+   [
+    "Comet",
+    "icy visitor with a tail"
+   ],
+   [
+    "Zodiac wheel",
+    "the 12 signs in a ring"
+   ],
+   [
+    "Moonstone",
+    "pale glowing gem"
+   ],
+   [
+    "Celestial",
+    "of the sky and stars"
+   ],
+   [
+    "Cosmos",
+    "the whole universe"
+   ],
+   [
+    "Stardust",
+    "tiny glittering specks"
+   ],
+   [
+    "Tarot art",
+    "deep colors and symbols"
+   ],
+   [
+    "Moon phases",
+    "a row of moons, new to full"
+   ],
+   [
+    "Candlelight",
+    "warm light for rituals"
+   ],
+   [
+    "Galaxy",
+    "a huge swirl of stars"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w13-27.png",
+  "format": "table",
+  "kicker": "Zodiac signs communication",
+  "headline": "Zodiac Signs\nCommunication",
+  "sub": "How each sign often speaks",
+  "colA": "SIGN",
+  "colB": "COMMUNICATION STYLE",
+  "note": "Sun-sign style only. Mercury's sign adds detail.",
+  "rows": [
+   [
+    "Aries",
+    "Direct and quick to the point"
+   ],
+   [
+    "Taurus",
+    "Calm, steady, no rush"
+   ],
+   [
+    "Gemini",
+    "Chatty, curious, witty"
+   ],
+   [
+    "Cancer",
+    "Gentle and feeling-led"
+   ],
+   [
+    "Leo",
+    "Warm and expressive"
+   ],
+   [
+    "Virgo",
+    "Precise and thoughtful"
+   ],
+   [
+    "Libra",
+    "Polite and diplomatic"
+   ],
+   [
+    "Scorpio",
+    "Intense and private"
+   ],
+   [
+    "Sagittarius",
+    "Honest and big-picture"
+   ],
+   [
+    "Capricorn",
+    "Practical and measured"
+   ],
+   [
+    "Aquarius",
+    "Original and a bit detached"
+   ],
+   [
+    "Pisces",
+    "Dreamy and intuitive"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w13-28.png",
+  "format": "kit",
+  "kicker": "Free printable",
+  "headline": "Astrology\nHouses",
+  "sub": "Areas of life and natural signs",
+  "page": "12-houses",
+  "banner": "6 printable pages · midnightalmanac.com",
+  "back": "birth-chart-cheat-sheet"
+ },
+ {
+  "file": "ma-w13-29.png",
+  "format": "spread",
+  "kicker": "Habit tarot spread",
+  "headline": "Habit\nTarot Spread",
+  "sub": "3 cards to start something new",
+  "cards": [
+   [
+    "I",
+    "Goal",
+    "What habit do I want?"
+   ],
+   [
+    "II",
+    "Hurdle",
+    "What gets in the way?"
+   ],
+   [
+    "III",
+    "Cue",
+    "What helps me start?"
+   ]
+  ],
+  "steps": [
+   "Name one small habit.",
+   "Lay three cards from left to right.",
+   "Read each card as a prompt, not a promise."
+  ]
+ },
+ {
+  "file": "ma-w13-30.png",
+  "format": "card",
+  "kicker": "Tarot card meanings",
+  "numeral": "IX",
+  "arcana": "MINOR ARCANA · CUPS",
+  "name": "Nine of Cups",
+  "sub": "Tarot card meaning",
+  "desc": "A man sits smiling in front of an arc of nine cups on a blue-draped table.",
+  "upright": [
+   "Contentment",
+   "Wishes fulfilled",
+   "Satisfaction",
+   "Gratitude"
+  ],
+  "reversed": [
+   "Smugness",
+   "Greed",
+   "Dissatisfaction",
+   "Hollow success"
+  ],
+  "rows": [
+   [
+    "In love",
+    "Enjoy what you have built together"
+   ],
+   [
+    "In career",
+    "Satisfaction in good work"
+   ],
+   [
+    "As advice",
+    "Pause and be grateful"
+   ],
+   [
+    "Yes or no",
+    "Yes"
+   ]
+  ],
+  "note": "Rider-Waite-Smith deck · Minor Arcana in order, one card at a time"
+ },
+ {
+  "file": "ma-w13-31.png",
+  "format": "card",
+  "kicker": "Tarot card meanings",
+  "numeral": "X",
+  "arcana": "MINOR ARCANA · CUPS",
+  "name": "Ten of Cups",
+  "sub": "Tarot card meaning",
+  "desc": "A couple raises their arms under a rainbow of ten cups, with two children dancing by a home.",
+  "upright": [
+   "Harmony",
+   "Family",
+   "Fulfillment",
+   "Joy"
+  ],
+  "reversed": [
+   "Discord",
+   "Disconnection",
+   "Unmet hopes",
+   "Family strain"
+  ],
+  "rows": [
+   [
+    "In love",
+    "Deep, shared happiness"
+   ],
+   [
+    "In career",
+    "A happy, supportive team"
+   ],
+   [
+    "As advice",
+    "Value home and belonging"
+   ],
+   [
+    "Yes or no",
+    "Yes"
+   ]
+  ],
+  "note": "Rider-Waite-Smith deck · Minor Arcana in order, one card at a time"
+ },
+ {
+  "file": "ma-w13-32.png",
+  "format": "kit",
+  "kicker": "Free printable",
+  "headline": "Moon Phase\nGuide",
+  "sub": "A printable guide to the moon's phases",
+  "page": "moon-phase-meanings",
+  "banner": "6 printable pages · midnightalmanac.com"
+ },
+ {
+  "file": "ma-w13-33.png",
+  "format": "table",
+  "kicker": "Tarot spreads cheat sheet",
+  "headline": "Tarot Spreads\nCheat Sheet",
+  "sub": "Which layout for how many cards",
+  "colA": "SPREAD SIZE",
+  "colB": "BEST FOR",
+  "note": "Start small. One clear question is enough.",
+  "rows": [
+   [
+    "1 card",
+    "A daily pull or quick answer"
+   ],
+   [
+    "2 cards",
+    "A choice or two sides"
+   ],
+   [
+    "3 cards",
+    "Past, present and next step"
+   ],
+   [
+    "4 cards",
+    "A check-in or fresh start"
+   ],
+   [
+    "5 cards",
+    "A cross for a deeper look"
+   ],
+   [
+    "7 cards",
+    "A horseshoe for a situation"
+   ],
+   [
+    "10 cards",
+    "The Celtic Cross, full story"
+   ]
+  ]
+ },
+ {
+  "file": "ma-w13-34.png",
+  "format": "spread",
+  "kicker": "Courage tarot spread",
+  "headline": "Courage\nTarot Spread",
+  "sub": "3 cards to find your next brave step",
+  "cards": [
+   [
+    "I",
+    "Fear",
+    "What scares me?"
+   ],
+   [
+    "II",
+    "Strength",
+    "What strength is mine?"
+   ],
+   [
+    "III",
+    "Step",
+    "What is my brave step?"
+   ]
+  ],
+  "steps": [
+   "Take a slow breath.",
+   "Lay three cards from left to right.",
+   "Read each card as a prompt, not a promise."
+  ]
+ },
+ {
+  "file": "ma-w13-35.png",
+  "format": "iconlist",
+  "kicker": "Full moon meaning",
+  "headline": "Full Moon\nMeaning",
+  "sub": "6 reflective themes for a bright night",
+  "rows": [
+   [
+    "Culmination",
+    "Something reaches its peak",
+    ""
+   ],
+   [
+    "Clarity",
+    "See what the light shows",
+    ""
+   ],
+   [
+    "Release",
+    "Let go of what is done",
+    ""
+   ],
+   [
+    "Gratitude",
+    "Notice what has grown",
+    ""
+   ],
+   [
+    "Ritual",
+    "Write, breathe, light a candle",
+    ""
+   ],
+   [
+    "Reflection",
+    "Look back over the cycle",
+    ""
+   ]
+  ]
+ }
+]
