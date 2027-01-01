@@ -1,0 +1,187 @@
+[
+ {
+  "layout": "schedule",
+  "category": "puppy",
+  "art": "puppy",
+  "title": "*Puppy Sleep* Schedule",
+  "subtitle": "How much they sleep, and how long they can last at night.",
+  "rows": [
+   {
+    "age": "8–10",
+    "unit": "weeks",
+    "points": [
+     "*18–20 hours* of sleep a day",
+     "Awake 30–60 min, then a nap",
+     "Night potty break every *2–3 hours*"
+    ]
+   },
+   {
+    "age": "3",
+    "unit": "months",
+    "points": [
+     "Still naps after every play",
+     "Awake about an hour at a time",
+     "Night stretch of about *3 hours*"
+    ]
+   },
+   {
+    "age": "4",
+    "unit": "months",
+    "points": [
+     "Longer awake times, fewer naps",
+     "Night stretch of about *4 hours*"
+    ]
+   },
+   {
+    "age": "6",
+    "unit": "months",
+    "points": [
+     "Two or three daytime naps",
+     "Night stretch of about *6 hours*"
+    ]
+   },
+   {
+    "age": "9–12",
+    "unit": "months",
+    "points": [
+     "Most sleep *through the night*",
+     "Adult dogs still sleep half the day"
+    ]
+   }
+  ],
+  "note": "A rough guide: every puppy is different. Worried? Ask your vet.",
+  "file": "puppy-sleep-schedule-pawclub"
+ },
+ {
+  "layout": "safelist",
+  "category": "safety",
+  "art": "bowl",
+  "title": "Can Dogs Eat *Strawberries*?",
+  "subtitle": "Yes, in moderation: plain, washed and cut small.",
+  "safeTitle": "Safe to serve",
+  "safe": [
+   {
+    "name": "Fresh",
+    "tip": "washed, stems off"
+   },
+   {
+    "name": "Sliced small",
+    "tip": "¼-inch pieces"
+   },
+   {
+    "name": "Frozen slices",
+    "tip": "let them soften a bit"
+   },
+   {
+    "name": "Mashed",
+    "tip": "on a lick mat"
+   },
+   {
+    "name": "With plain yogurt",
+    "tip": "xylitol-free only"
+   }
+  ],
+  "neverTitle": "Skip these",
+  "never": [
+   {
+    "name": "Canned in syrup",
+    "tip": "added sugar"
+   },
+   {
+    "name": "Strawberry yogurt",
+    "tip": "sugar or xylitol"
+   },
+   {
+    "name": "Jam and jelly",
+    "tip": "sugar, sweeteners"
+   },
+   {
+    "name": "Ice cream",
+    "tip": "sugar, maybe xylitol"
+   },
+   {
+    "name": "Cakes and sweets",
+    "tip": "may hide chocolate"
+   }
+  ],
+  "carefulTitle": "How many a day?",
+  "careful": [
+   {
+    "name": "Up to 20 lb",
+    "tip": "1–2 slices"
+   },
+   {
+    "name": "21–50 lb",
+    "tip": "2–6 slices"
+   },
+   {
+    "name": "Over 50 lb",
+    "tip": "a handful"
+   }
+  ],
+  "note": "Ate xylitol? Call your vet or ASPCA Poison Control (888) 426-4435.",
+  "file": "can-dogs-eat-strawberries-pawclub"
+ },
+ {
+  "layout": "names",
+  "category": "names",
+  "art": "kitten",
+  "title": "*Black Cat* Names",
+  "subtitle": "36 girl, boy and starry night ideas.",
+  "groups": [
+   {
+    "name": "Girl names",
+    "items": [
+     "Luna",
+     "Willow",
+     "Velvet",
+     "Morticia",
+     "Lilith",
+     "Belladonna",
+     "Wednesday",
+     "Ivy",
+     "Nova",
+     "Pepper",
+     "Olive",
+     "Coco"
+    ]
+   },
+   {
+    "name": "Boy names",
+    "items": [
+     "Binx",
+     "Bagheera",
+     "Loki",
+     "Jasper",
+     "Ozzy",
+     "Vader",
+     "Edgar",
+     "Felix",
+     "Bruno",
+     "Hades",
+     "Pluto",
+     "Thor"
+    ]
+   },
+   {
+    "name": "Night sky",
+    "items": [
+     "Orion",
+     "Cosmo",
+     "Comet",
+     "Galaxy",
+     "Starling",
+     "Lunar",
+     "Nebula",
+     "Vega",
+     "Astro",
+     "Twilight",
+     "Moonbeam",
+     "Void"
+    ]
+   }
+  ],
+  "note": "Say them out loud: the one that fits will stick.",
+  "file": "black-cat-names-pawclub"
+ }
+]
